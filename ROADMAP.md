@@ -30,6 +30,23 @@ presentation and tooling can change between runs of the same version.
 - **Harder context traps.** In v1 almost every model keeps 98–100 % of the assertions; the
   track does not separate the field.
 
+- **Slop score as its own figure.** How much stock AI phrasing a text carries, reported next to
+  the ranking rather than folded into it. Half counted (a German phrase list: "nicht nur …
+  sondern auch", "ein Tanz aus …", "es ist wichtig zu beachten", tricolons, em-dash rhythm;
+  matches per 1,000 words), half judged (the three judges quote each phrase before they count
+  it, so a verdict can be checked against the text). The counted half is code, like the answer
+  keys, and needs a human-written German anchor so that "low" means something. Idea from
+  ToneBench (benchmark.towardsai.com), which splits its slop score the same way.
+
+- **Continuing in an author's voice.** Hermes 3000's style samples and "Meine Sicht" promise
+  that a model continues in the author's own voice; v1 never measures that. Task: 2–5 samples
+  by one author plus the scene so far; the model writes the continuation. Judged blind against
+  the author's own continuation, which the model never sees: voice match first, then craft, and
+  code checks for 5-word sequences copied from the samples (copying is not matching a voice).
+  Needs texts whose continuation is not on the web — public-domain prose would be in the
+  training data, so ask authors for unpublished material or use our own fixtures. ToneBench
+  does the same for one YouTube creator with a private reference script.
+
 ## Lessons from v1 (already applied)
 
 - Every reasoning model needs an explicit effort; without one, OpenRouter models think until
