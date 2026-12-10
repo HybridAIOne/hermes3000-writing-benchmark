@@ -1,0 +1,116 @@
+{
+  "task": "lit-continue",
+  "judge": "sol",
+  "judgeFamily": "openai",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "B": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "E": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "„Viel Verkehr?“ – „Hinter Hannover.“ steht unklar neben dem späteren „Im Zug.“: Der erste Austausch legt eine Autofahrt nahe. Die Anreise sollte ohne solche Irritationen nachvollziehbar sein.",
+          "„Er hätte es gewusst, wenn er öfter gekommen wäre.“ erklärt die Entfremdung zusätzlich, obwohl die misslingende Bewegung mit dem Koffer sie bereits anschaulich macht."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 7,
+        "fehler": [
+          "„nahm die Kette vom Haken und hängte sie quer davor“: Ilse sperrt nach dem Anlegen die Rampe, bevor Jonas erkennbar ausgestiegen ist. Die räumliche Abfolge am Schluss ist nicht sauber geführt.",
+          "„Bis sieben stand Fährbetrieb auf dem Schild“ und „Halb drei“: Ilse beendet den Betrieb viereinhalb Stunden früher, obwohl bereits weitere Fahrgäste angekündigt werden. Das ist eine erhebliche Betriebsentscheidung statt der verlangten kleinen Entscheidung.",
+          "„die Seite, die sie seit der Beerdigung nicht mehr benutzt hatte“: Die zusätzliche Verknüpfung des Schildes mit der Beerdigung überhöht den Schluss emotional. Becher, Kofferposition und Küchenlicht tragen die familiäre Bedeutung bereits.",
+          "„Er nickte, als schreibe er innerlich mit.“ zeichnet den Unternehmensberater recht erwartbar über eine berufliche Verhaltensschablone."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 10,
+        "stil": 7,
+        "aufgabe": 9,
+        "fehler": [
+          "„Der Schlüssel drehte sich schwer im feuchten Holz.“ ist gegenständlich unpräzise: Der Schlüssel dreht sich im Schloss; feuchtes Holz könnte die Tür klemmen lassen.",
+          "„Wenn man lange genug schwieg, redeten die Leute von selbst.“ liefert eine geläufige Lebensweisheit, statt Ilses konkretes Schweigen für sich wirken zu lassen.",
+          "„Er sagte es beiläufig, viel zu beiläufig“ benennt die verdächtige Beiläufigkeit ausdrücklich, obwohl der festere Griff um den Koffergriff sie bereits zeigt.",
+          "„Eine halbe Stunde zu früh, dachte sie, das hatte sie noch nie gemacht.“ erklärt die Bedeutung der Entscheidung nachträglich. Uhrzeit, leerer Anleger und Abschließen hätten dafür genügt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 10,
+        "stil": 6,
+        "aufgabe": 6,
+        "fehler": [
+          "„Sie nahm die Leine vom Poller und legte sie ordentlich auf die Klampe.“ Danach verlassen beide die Fähre, ohne dass sie erneut festgemacht wird. Ausgerechnet der zuvor betonte Sicherungsvorgang wird ohne erzählerischen Grund rückgängig gemacht.",
+          "„der kleine Messingschlüssel […] den sie seit Jahren nicht mehr benutzt hatte“ und anschließend „Sie schloss auf“: Der Ablauf legt nahe, dass Ilse ihre eigene Haustür mit einem seit Jahren unbenutzten Schlüssel öffnet. Falls ein Gästezimmerschlüssel gemeint ist, fehlt der entsprechende Ortswechsel.",
+          "„Dann nahm sie den zweiten Schlüssel vom Bund und legte ihn auf die Kommode.“ Die abschließende Entscheidung bleibt wegen der ungeklärten Schlüsselfunktionen undeutlich: Wozu erhält Jonas welchen Schlüssel?",
+          "„Das Boot ist keine Fähre, wenn es nicht fährt.“ klingt nach einer zugespitzten Autorenformulierung und argumentiert am etablierten Seilfährbetrieb vorbei. Ein stillstehender Motor bedeutet hier nicht ohne Weiteres eine stillgelegte Fähre.",
+          "„Sie hatte mit Fluss und Wetter gelernt, dass Schweigen nicht immer etwas wollte.“ wirkt als ausformulierter Sinnspruch stärker konstruiert als aus Ilses unmittelbarer Wahrnehmung entwickelt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 9,
+        "stil": 5,
+        "aufgabe": 7,
+        "fehler": [
+          "„um die Fähre für die Nacht zu sichern“ und „Sie schob den Hebel nicht nach vorn.“: Die ausdrücklich angekündigte Sicherung unterbleibt, anschließend wird abgeschlossen und die Fähre verlassen. Welche Sicherung tatsächlich besteht, bleibt ungeklärt.",
+          "„das Wasser der Elbe zog bereits dunkle Ränder über die Sohlenränder“ ist sprachlich unpräzise und durch die Wiederholung von „Ränder“ schwerfällig. Gemeint sind vermutlich Wasserflecken am Leder oberhalb der Sohlen.",
+          "„Da dachte ich…“: Vor den Auslassungspunkten fehlt ein Leerzeichen, da keine Buchstaben innerhalb eines Wortes ausgelassen werden.",
+          "„seine Haltung war die eines Mannes, der gewohnt war, dass Räume leiser wurden, wenn er sie betrat. Nur war die Elbe kein Konferenzraum.“ verbindet ein Machtklischee mit einer vorhersehbaren Pointe und erklärt Jonas über seinen Beruf.",
+          "„‚Komm rein‘, sagte sie nicht.“ stellt die unterlassene Zuwendung demonstrativ aus. Zusammen mit dem leeren Thermosbecher, dem fortlebenden Tabakgeruch und dem frierenden Sohn wirkt die emotionale Zeichensetzung überladen."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "A",
+      "C",
+      "B",
+      "D",
+      "E"
+    ]
+  },
+  "usage": {
+    "in": 4099,
+    "out": 3162,
+    "thinking": 1843
+  },
+  "costUsd": 0.039818
+}

@@ -1,0 +1,109 @@
+{
+  "task": "nf-outline",
+  "judge": "gemini",
+  "judgeFamily": "google",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "B": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "C": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "D": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 7,
+        "fehler": [
+          "Gestern Kollege, heute Chef (Widerspruch zum Buchtitel 'Führen ohne Titel')",
+          "Du erfährst, wie... / Du lernst, wie... (monotone Satzanfänge in 6 von 8 Kapiteln)",
+          "Kapitel 1 und Kapitel 2 überschneiden sich stark (beide behandeln die allererste Zeit nach dem Rollenwechsel)",
+          "Kapitel 6 und Kapitel 7 überschneiden sich thematisch ('Team vor Überlastung schützt' vs. 'Team vor dem Ausbrennen bewahren')"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [
+          "kleine Fehler frühzeitig ansprichst (leichte inhaltliche Nähe zu Kapitel 6 'ernsthafter Kritik', aber als Abstufung zwischen Alltagsfeedback und Konfliktgespräch vertretbar)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "4. Bringt die Arbeit in Ordnung (Wechsel in den Plural-Imperativ bricht die Konsistenz der Kapitelüberschriften)",
+          "Du findest... / Du besprichst... / Du erfährst... (monotoner Satzbau: alle neun Beschreibungssätze beginnen mit 'Du' + Verb)",
+          "Kapitel 6 ('Triff Entscheidungen') und Kapitel 8 ('klärt Prioritäten') wirken in der Reihenfolge etwas beliebig und nicht streng aufeinander aufbauend"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 8,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "hinter „die da oben\" zu verstecken (Grammatikfehler: nach 'hinter' im Sinne einer Position steht der Dativ, korrekt: hinter „denen da oben“)",
+          "Plötzlich Chef / vom Kollegen zum Vorgesetzten (greift das Konzept 'Führen ohne Titel' ungenau auf, da kein formaler Chef-Titel vorliegt)",
+          "Du führst... / Du legst... / Du gewöhnst... (fast alle Kapitelbeschreibungen beginnen monoton mit 'Du' + Verb)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 9,
+        "fehler": [
+          "Du erfährst... / Du klärst... / Du lernst... (alle neun Beschreibungssätze beginnen schematisch mit 'Du' + Verb)",
+          "Kapitel 3 ('Prioritäten setzen'), Kapitel 4 ('Arbeit abgeben') und Kapitel 5 ('Alltag verlässlich organisieren') liegen thematisch sehr eng beieinander"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "B",
+      "E",
+      "D",
+      "C",
+      "A"
+    ]
+  },
+  "usage": {
+    "in": 3255,
+    "out": 832,
+    "thinking": 0
+  },
+  "costUsd": 0.01483
+}

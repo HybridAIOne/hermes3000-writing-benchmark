@@ -1,0 +1,117 @@
+{
+  "task": "nf-opening",
+  "judge": "opus",
+  "judgeFamily": "anthropic",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "D": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "E": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 8,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "„Ich wollte dich sowieso noch ansprechen“, sagt Martin – passt nicht zur Szene, denn du bist zu ihm gekommen; der Satz verpufft, ohne aufgegriffen zu werden",
+          "„die richtigen Worte zu finden, mit denen niemand sich unwohl fühlt“ – holprige Wortstellung (besser: „bei denen sich niemand unwohl fühlt“)",
+          "„Du brauchst Klarheit, Vorbereitung und den Mut, das Gespräch rechtzeitig zu beginnen.“ – generischer Schlusssatz ohne Bezug zur Szene",
+          "„Genau in solchen Momenten zeigt sich, ob du ein schwieriges Gespräch führst oder ihm ausweichst.“ – wirkt formelhaft, der Übergang von der Szene zur Lehre ist abrupt"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 9,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "„Geht schneller, denkst du.“ – elliptisch, als innerer Monolog aber vertretbar",
+          "„Dafür brauchst du keinen Titel und keine besonders schlagfertigen Sätze.“ – leicht formelhafte Wendung zum Buchtitel",
+          "Mit gut 270 Wörtern etwas über der Vorgabe"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 5,
+        "fehler": [
+          "Vier Absätze statt des geforderten einen Einstiegsabsatzes; mit rund 300 Wörtern zudem deutlich zu lang",
+          "„Trotzdem grummelt es in deinem Bauch.“ – Klischee, dazu „kein Fass aufmachen“, „um den heißen Brei herum“ – Floskelhäufung",
+          "„Also schiebt man sie auf“ – Wechsel von der Du-Ansprache zum unpersönlichen „man“",
+          "„sondern nur ein gutes Handwerkszeug für den Moment“ und „keinen Chef-Sessel“ – abgegriffene Bilder",
+          "„Und genau an diesem Punkt stehst du vor der Hürde, vor der sich fast alle drücken“ – schiefes Bild (vor einer Hürde stehen / sich vor etwas drücken)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "„um den heißen Brei herumgeredet zu haben“ – Floskel",
+          "„keinen Mumm hast“ – stilistisch flapsig für ein Sachbuch",
+          "„Genau darum geht es in diesem Kapitel“ – Meta-Ankündigung, etwas lehrbuchhaft",
+          "Mit rund 290 Wörtern zu lang"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 5,
+        "fehler": [
+          "Zwei Absätze statt eines Einstiegsabsatzes",
+          "„sondern dein schärfstes Werkzeug“ / „sie bauen es erst auf“ – Ratgeber-Pathos mit Slogancharakter",
+          "„diese typische Sandwich-Methode“ – Methodenjargon, nahe am Buzzword",
+          "„Sondern weil du derjenige bist, der den Hut für das Projekt aufhat.“ – schließt Leserinnen aus; „den Hut aufhaben“ ist zudem umgangssprachlich",
+          "„Dein Kaffee ist längst kalt, aber du starrst immer noch auf die Tasse.“ – klischeehafter Einstieg; dazu „weichzuspülen“, „auf stur schaltet“ – Häufung von Floskeln"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "B",
+      "D",
+      "A",
+      "C",
+      "E"
+    ]
+  },
+  "usage": {
+    "in": 5329,
+    "out": 2394,
+    "thinking": 1012
+  },
+  "costUsd": 0.069196
+}

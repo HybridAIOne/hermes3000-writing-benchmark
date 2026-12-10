@@ -1,0 +1,20 @@
+{
+  "task": "nf-outline",
+  "model": "gpt-6-luna",
+  "run": 1,
+  "text": "# *Führen ohne Titel*\n\n1. **Der erste Tag in der neuen Rolle** — Du findest einen guten Einstieg, ohne sofort alles verändern oder schon auf jede Frage eine Antwort haben zu müssen.\n\n2. **Kläre deinen Auftrag** — Du besprichst mit deiner Führungskraft, wofür du zuständig bist, was du entscheiden darfst und woran gute Arbeit erkennbar ist.\n\n3. **Lerne dein Team kennen** — Du erfährst in Gesprächen, was den Menschen wichtig ist, worin sie gut sind und was sie von dir erwarten.\n\n4. **Bringt die Arbeit in Ordnung** — Du sorgst mit dem Team für klare Ziele, Prioritäten und Zuständigkeiten im Alltag.\n\n5. **Gib Verantwortung ab** — Du überträgst Aufgaben passend, vereinbarst den nötigen Spielraum und bleibst dran, ohne ständig einzugreifen.\n\n6. **Triff Entscheidungen und stehe dazu** — Du holst die nötigen Informationen ein, entscheidest rechtzeitig und erklärst, wie es weitergeht.\n\n7. **Führe schwierige Gespräche** — Du sprichst Probleme bei Leistung, Verhalten oder Zusammenarbeit klar und respektvoll an und vereinbarst konkrete nächste Schritte.\n\n8. **Geh mit widersprüchlichen Erwartungen um** — Du machst Konflikte zwischen Anforderungen sichtbar, klärst Prioritäten und erklärst, was mit den verfügbaren Mitteln machbar ist.\n\n9. **Finde deine eigene Art zu führen** — Du ziehst aus deinen Erfahrungen und Rückmeldungen Grundsätze, die zu dir passen und deinem Team Orientierung geben.",
+  "usage": {
+    "in": 123,
+    "out": 856,
+    "thinking": 512
+  },
+  "costUsd": 0.0004403,
+  "finish": "stop",
+  "reportedModel": "gpt-6-luna",
+  "upstream": null,
+  "latencyMs": 6856,
+  "meta": [
+    "heading"
+  ],
+  "at": "2026-12-09T23:30:01.546Z"
+}

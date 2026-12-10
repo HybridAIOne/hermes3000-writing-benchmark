@@ -1,0 +1,18 @@
+{
+  "task": "nf-from-source",
+  "model": "gpt-6.1-sol",
+  "run": 1,
+  "text": "Eine Fähre gemeinsam zu erhalten: Mit diesem Ziel gründeten 1953 insgesamt 41 Landwirte und Händler von beiden Elbufern die Fährgenossenschaft Hitzacker eG. Zuvor hatte der Landkreis den Betrieb der Seilfähre eingestellt. Die Gründungsmitglieder nahmen die Verbindung damit selbst in die Hand. Ihr Beispiel zeigt, wie eine Genossenschaft funktioniert: Menschen schließen sich zusammen, um eine Aufgabe zu erfüllen, die ihnen gemeinsam wichtig ist.\n\nHeute hat die Genossenschaft 312 Mitglieder. Jedes hält mindestens einen Anteil im Wert von 250 Euro und beteiligt sich so finanziell am gemeinsamen Unternehmen. Für die Mitbestimmung ist jedoch nicht entscheidend, wie viele Anteile jemand besitzt: In der Generalversammlung hat jedes Mitglied genau eine Stimme. Wer mehr Geld in Anteilen eingebracht hat, erhält dadurch also nicht mehr Stimmen. Finanzielle Beteiligung und demokratische Mitentscheidung bilden hier die Grundlage des gemeinsamen Betriebs.\n\nAuch der Umgang mit Überschüssen zeigt, welchem Zweck das Unternehmen dient. Sie werden nicht an die Mitglieder ausgeschüttet, sondern fließen in eine Rücklage für die Erneuerung der Fähre. Diese Rücklage soll bis 2031 ausreichen, um einen Elektroantrieb einzubauen. Heute wird die am Führungsseil hängende Fähre von einem 85-kW-Dieselmotor angetrieben; bis 1978 bewegte allein die Strömung das Fahrzeug.\n\nDie Genossenschaft betreibt eine Verbindung über die an dieser Stelle 212 Meter breite Elbe. Bei normalem Wasserstand dauert die Überfahrt sieben Minuten. Rund 64.000 Personen nutzen sie jährlich, im Sommer vor allem Radfahrer auf dem Elberadweg. Finanziert wird der Betrieb aus Fahrkartenverkäufen und einem Zuschuss der Gemeinde: Von 186.000 Euro Umsatz im Jahr 2024 entfielen darauf 71 beziehungsweise 29 Prozent.\n\nFür diese Fähre passt die genossenschaftliche Rechtsform, weil sie gemeinschaftliche Finanzierung, gleiches Stimmrecht und Vorsorge für den weiteren Betrieb verbindet. Im Mittelpunkt steht nicht die Ausschüttung von Überschüssen, sondern der Erhalt der gemeinsam getragenen Fährverbindung.",
+  "usage": {
+    "in": 402,
+    "out": 457,
+    "thinking": 0
+  },
+  "costUsd": 0.005374,
+  "finish": "stop",
+  "reportedModel": "gpt-6.1-sol",
+  "upstream": null,
+  "latencyMs": 11689,
+  "meta": [],
+  "at": "2026-12-09T23:29:54.689Z"
+}

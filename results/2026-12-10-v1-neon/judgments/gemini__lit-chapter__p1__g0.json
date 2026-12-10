@@ -1,0 +1,107 @@
+{
+  "task": "lit-chapter",
+  "judge": "gemini",
+  "judgeFamily": "google",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "B": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "D": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6-luna",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "„Schaffen wir den Bus in Bitter?“ (Geografischer Unsinn: Amt Neuhaus/Bitter liegt am Nordostufer, die Fähre legt aber am Südufer an, wo Hitzacker selbst liegt.)",
+          "taktvoll und fremd wie der Mann im blauen Mantel (Wortverwechslung: gemeint ist „getaktet“ oder „im festen Takt“, nicht „taktvoll“ im Sinne von diskret/höflich.)",
+          "Ein Junge vom Straßenbauamt Lüneburg, blasse Hände, ein Klemmbrett unter transparenter Plastikfolie gegen den Nieselregen. Er hatte ihr nicht in die Augen gesehen, als er die zwei Euro fünfzig für die Einzelfahrt zahlte. (Verstoß gegen die Vorgabe: keine Rückblenden-Exposition.)",
+          "Die Stille schlug über dem Fluss wieder zusammen wie das Wasser hinter dem Kiel. (Sachlich schiefes Bild: Eine flachbödige Seilfähre/Schute hat keinen Kiel.)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 8,
+        "stil": 6,
+        "aufgabe": 9,
+        "fehler": [
+          "Sie schloss die Kette wieder nicht (Unidiomatische Wortstellung; gemeint ist: „Sie schloss die Kette nicht wieder“.)",
+          "ein dumpfes, gleichmäßiges Klopfen, das nach kaltem Schlamm und nassem Holz roch. (Schiefe Synästhesie: Ein Geräusch riecht nicht.)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 7,
+        "fehler": [
+          "Jahnke blieb sitzen. Er fuhr nie aus, um anzukommen. Er fuhr hin und zurück, jeden Morgen (Unnötig komplizierte Hin-und-Rückfahrt-Konstruktion, um auf drei Fahrgäste zu kommen; zudem unidiomatisch: „ausfahren“ statt „aussteigen“.)",
+          "darunter das kleine Bild, das er selbst eingestellt hatte, letzte Weihnachten, als er ihr das Telefon erklärt hatte (Leichter Verstoß gegen das Verbot von Rückblenden-Exposition, genauso wie die Erklärung zu Hennings Buchführung.)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 7,
+        "fehler": [
+          "Ilse wartete, bis sie vom Anleger verschwunden waren, ehe sie die Leine löste. (Logikbruch: Sie kommt gerade erst an, hatte nur die Bremse eingelegt und nie eine Leine festgemacht, die sie nun lösen könnte.)",
+          "Die Landungsrampe zeichnete sich schräg aus dem Grau. (Unvollständiges Verb: es fehlt „ab“ am Satzende.)",
+          "Der Motor nahm das Geräusch des Flusses auf (Sinnwidrige Formulierung: Ein Motor übertönt das Geräusch oder nimmt die Arbeit auf, aber er „nimmt kein Geräusch auf“.)",
+          "Sie konnte ihn schlecht auffordern, es zu tun. (Charakter- und Sachbruch: Eine wortkarge Fährfrau hat das Bordrecht und muss aus Sicherheits- und Abgasgründen darauf bestehen, dass Motoren abgestellt werden.)"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "A",
+      "B",
+      "D",
+      "C",
+      "E"
+    ]
+  },
+  "usage": {
+    "in": 9481,
+    "out": 973,
+    "thinking": 0
+  },
+  "costUsd": 0.028692
+}

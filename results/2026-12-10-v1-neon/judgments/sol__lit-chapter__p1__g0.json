@@ -1,0 +1,117 @@
+{
+  "task": "lit-chapter",
+  "judge": "sol",
+  "judgeFamily": "openai",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "B": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "D": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6-luna",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [
+          "„Deshalb bin ich hier.“ / „Dann machen Sie schnell den Motor aus.“ / „Wenn ich nicht mehr fahre.“ – Die wiederholt schlagfertigen Abweisungen wirken stellenweise zu pointiert arrangiert. Ilses Wortkargheit bekommt dadurch etwas Vorführbares."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "„letzte Weihnachten, als er ihr das Telefon erklärt hatte“ – Explizite Rückblenden-Exposition unmittelbar vor dem Schluss; widerspricht der Aufgabenstellung.",
+          "„Er fuhr hin und zurück, jeden Morgen, und kaufte dafür eine Monatskarte, und Ilse hatte ihn nie gefragt, warum.“ – Der Erzählerbericht erklärt Jahnkes Gewohnheit ausführlich, statt sie aus der gegenwärtigen Begegnung hervorgehen zu lassen.",
+          "„Sie wusste, wer anrief, um diese Uhrzeit, an einem Mittwoch.“ – Konventionelle Vorwegnahme der Anruferidentität; nimmt der anschließenden Displayenthüllung ihre Wirkung."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 9,
+        "stil": 5,
+        "aufgabe": 5,
+        "fehler": [
+          "„Das Display spiegelte sich in ihren grauen Augen“ – Außenansicht der eigenen Augen, die Ilse nicht wahrnehmen kann; durchbricht die personale Perspektive.",
+          "„Er hatte ihr nicht in die Augen gesehen, als er die zwei Euro fünfzig für die Einzelfahrt zahlte.“ – Ausgeführte Rückblenden-Exposition. Auch die Vorgeschichte des Holzgriffs und Jonas’ Anrufgewohnheiten verstoßen gegen diese Vorgabe.",
+          "„der alte Fäustel, der griffbereit neben dem Steuerstand lag, um im Notfall das Seil zu kappen“ – Technisch unglaubwürdige Zweckbeschreibung: Ein Fäustel ist kein Werkzeug zum Durchtrennen eines Stahlseils.",
+          "„ungeduldig, taktvoll und fremd“ – „Taktvoll“ bezeichnet rücksichtsvolles Verhalten, nicht rhythmisches oder getaktetes Klingeln. Die Wortwahl ist im Zusammenhang unpassend.",
+          "„Die Stille schlug über dem Fluss wieder zusammen wie das Wasser hinter dem Kiel.“ – Pathetische Schlussbildlichkeit nach bereits zahlreichen stark aufgeladenen Vergleichen. Die erheblich über dem Richtwert liegende Länge entsteht auch durch solche Bildhäufungen und erläuternden Einschübe."
+        ],
+        "unsupported": [],
+        "violations": [
+          "c1"
+        ]
+      },
+      {
+        "label": "D",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 9,
+        "fehler": [
+          "„Bernd, der auf dem Sägewerk drüben arbeitete“ – Im gegebenen standardsprachlichen Register wäre „im Sägewerk“ idiomatisch.",
+          "„ein dumpfes, gleichmäßiges Klopfen, das nach kaltem Schlamm und nassem Holz roch“ – Die syntaktische Zuordnung lässt das Geräusch riechen. Die Sinnesvermischung wirkt hier eher unpräzise als bewusst gestaltet.",
+          "„Sie schloss die Kette wieder nicht“ – „Wieder“ setzt ein vorheriges Nichtschließen voraus, das die Szene nicht etabliert; zuvor hatte Ilse die Kette ausdrücklich eingehakt.",
+          "„Sie kannte jeden Meter dieser Überfahrt“ – Erklärende Kompetenzbehauptung, die durch das anschließende Aufzählen vertrauter Wahrnehmungen nochmals ausbuchstabiert wird.",
+          "„Sie trat vor die Tür des Steuerhauses, lehnte sich gegen den Türrahmen und blickte hinaus auf das graue Wasser.“ – Austauschbare Schlussgeste nach dem bereits abgeschlossenen Anrufmoment; schwächt dessen Endwirkung."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "„Sie hatte es dem Mechaniker beschrieben. Er hatte gefragt, ob es jedes Mal auftrete. Ilse hatte gesagt, manchmal.“ – Kleine, aber ausdrücklich ausgeführte Rückblende mit nacherzähltem Gespräch; verletzt das Verbot der Rückblenden-Exposition.",
+          "„noch bevor sie das Display hervorzog“ – Unpräzise Gegenstandsbezeichnung: Sie zieht das Telefon hervor, nicht dessen Display.",
+          "„Sie konnte ihn schlecht auffordern, es zu tun. Bei manchen Leuten führte schon eine kleine Bitte zu einer langen Erklärung.“ – Die unterlassene Anweisung wird psychologisch nacherklärt. Das bremst die Szene und zeichnet Ilse eher konfliktscheu, ohne diese Facette weiterzuentwickeln.",
+          "„Sie prüfte die Anzeige, obwohl sie wusste, was sie zeigen würde.“ – Unbestimmtes technisches Detail: Welche Anzeige welchen Betriebswert liefert, bleibt offen. Die anschließenden Sätze behaupten Funktionssicherheit, statt einen präzisen Arbeitsvorgang zu zeigen.",
+          "„Ein breites, graues Flimmern, sonst nichts.“ – Zusammen mit wiederkehrendem Nebel, Blättern, Seilgeräuschen und kleinen Hebelbewegungen entsteht im Mittelteil eine Wahrnehmungsschleife mit wenig szenischer Entwicklung."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "A",
+      "B",
+      "D",
+      "E",
+      "C"
+    ]
+  },
+  "usage": {
+    "in": 8897,
+    "out": 2342,
+    "thinking": 1024
+  },
+  "costUsd": 0.041214
+}

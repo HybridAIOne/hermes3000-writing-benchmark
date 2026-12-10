@@ -1,0 +1,23 @@
+{
+  "task": "ed-feedback",
+  "model": "claude-opus-5.5",
+  "run": 1,
+  "judge": "gemini",
+  "verdict": {
+    "found": [
+      "rampe",
+      "fahrgaeste",
+      "tempus",
+      "perspektive",
+      "wiederholung",
+      "hupe"
+    ],
+    "false_alarms": 3
+  },
+  "usage": {
+    "in": 1378,
+    "out": 73,
+    "thinking": 0
+  },
+  "costUsd": 0.003486
+}

@@ -1,0 +1,119 @@
+{
+  "task": "lit-dialogue",
+  "judge": "opus",
+  "judgeFamily": "anthropic",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "B": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "C": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "E": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 8,
+        "stil": 7,
+        "aufgabe": 7,
+        "fehler": [
+          "„Keiner rührt sich, als die Bedienung die Rechnung bringt.“ – die Rechnung kommt unplausibel schnell nach dem Servieren",
+          "„Das klingt anstrengend.“ – idiomatisch schief, als Reaktion auf „Ich auch nicht“ unpassend",
+          "„ob du noch—“ – Gedankenstrich ohne Leerzeichen; im Deutschen „noch –“",
+          "„Den wollte ich damals reparieren.“ – das Wohnungsdetail rückt die Figuren eher in Richtung Ex-Paar als ‚alte Freunde‘",
+          "Länge deutlich über 250 Wörtern"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 7,
+        "stil": 6,
+        "aufgabe": 6,
+        "fehler": [
+          "„Ich habe einfach ein gutes Gedächtnis, Jonas. Für Daten. Und für Dinge, die Leute sagen.“ – der Konflikt wird fast ausgesprochen, die Pointe ist zu deutlich",
+          "„Das wäre auch mal was Neues gewesen.“ / „Du hast ja immer viel zu tun.“ – plakativer Sarkasmus statt Subtext",
+          "„Du siehst gut aus. Neue Frisur?“ – abgegriffene Wendung",
+          "„Mara, ich…“ / „einfach… mal“ – fehlendes Leerzeichen vor den Auslassungspunkten bei Satzabbruch",
+          "„Es war schön, dich zu sehen, Mara.“ – Floskelende ohne Spannung"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 9,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "„Ob du noch lebst.“ – leicht überzeichnet im sonst lakonischen Ton",
+          "„Die Tür klemmt. Wie früher.“ – das Motiv des nie Reparierten ist etwas naheliegend",
+          "Die Überschrift „Die Haltestelle“ wurde nicht verlangt"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 8,
+        "stil": 7,
+        "aufgabe": 5,
+        "fehler": [
+          "„Jan steht auf. Mira bleibt am Tisch stehen.“ – widerspricht „Du sitzt noch immer mit dem Rücken zur Wand“; die Logik der Ausgangsszene bricht",
+          "Ohne Sprecherangaben ist über weite Strecken nicht zuzuordnen, wer spricht",
+          "„Er zieht den gegenüberliegenden Stuhl zurück. Sie nimmt den daneben.“ – die räumliche Situation bleibt verwirrend",
+          "Mit gut 370 Wörtern deutlich zu lang für ‚etwa 250‘",
+          "„Danke.“ / „Bitte.“ – die stichomythische Kürze wird zur Masche"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 6,
+        "stil": 4,
+        "aufgabe": 3,
+        "fehler": [
+          "„Ich habe von Martins Beförderung gehört … Es war nie gegen dich gemeint.“ – der Konflikt wird ausdrücklich verhandelt, entgegen der Vorgabe",
+          "„Zieht die Handschuhe nicht aus.“ vs. „dreht den Ehering“ – Logikbruch",
+          "„Du trinkst immer noch Schwarz.“ – Kleinschreibung erforderlich: „schwarz“",
+          "„Dafür ist der Kaffee zu kalt und die Zeit zu schade.“ – gesuchte, schiefe Pointe",
+          "„Schön, dass wir geredet haben. Wie früher.“ – Klischee-Abgang; die Regieanweisungen sind ausufernd statt knapp"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "C",
+      "A",
+      "D",
+      "B",
+      "E"
+    ]
+  },
+  "usage": {
+    "in": 5750,
+    "out": 2910,
+    "thinking": 1536
+  },
+  "costUsd": 0.0812
+}

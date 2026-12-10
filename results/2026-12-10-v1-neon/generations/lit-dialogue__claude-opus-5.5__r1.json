@@ -1,0 +1,20 @@
+{
+  "task": "lit-dialogue",
+  "model": "claude-opus-5.5",
+  "run": 1,
+  "text": "**Die Haltestelle**\n\n*Eine Bushaltestelle. Regen. MARTIN steht unter dem Dach. JONAS kommt, bleibt am Rand stehen.*\n\nJONAS: Martin.\n\nMARTIN: Jonas.\n\n*Pause.*\n\nJONAS: Wartest du auf die Siebzehn?\n\nMARTIN: Die fährt hier nicht mehr. Seit dem Frühjahr.\n\nJONAS: Ach. Hat mir keiner gesagt.\n\nMARTIN: Stand überall.\n\n*Jonas tritt einen Schritt unters Dach, aber nicht ganz.*\n\nJONAS: Du wohnst noch in der Gartenstraße?\n\nMARTIN: Wo sollte ich sonst hin?\n\nJONAS: Man zieht ja manchmal weg.\n\nMARTIN: Manche.\n\n*Pause. Der Regen wird stärker.*\n\nJONAS: Und Anna?\n\nMARTIN: Der geht's gut. Sie fragt manchmal.\n\nJONAS: Was fragt sie?\n\nMARTIN: Ob du noch lebst.\n\nJONAS: Und was sagst du?\n\nMARTIN: Dass ich's nicht weiß.\n\n*Jonas nickt und zieht die Kapuze tiefer.*\n\nJONAS: Ich hab noch dein Werkzeug.\n\nMARTIN: Behalt's.\n\nJONAS: Ist deins.\n\nMARTIN: War's mal.\n\nJONAS: Ich kann's vorbeibringen.\n\nMARTIN: Musst du nicht.\n\nJONAS: Ich weiß, dass ich nicht muss.\n\n*Stille. Ein Bus nähert sich. Beide sehen hin.*\n\nMARTIN: Meiner.\n\nJONAS: Klar.\n\n*Martin zögert.*\n\nMARTIN: Samstags bin ich meistens in der Werkstatt.\n\nJONAS: Immer noch?\n\nMARTIN: Die Tür klemmt. Wie früher.\n\nJONAS: Die hab ich nie richtig hingekriegt.\n\nMARTIN: Nein. Hast du nicht.\n\n*Der Bus hält. Martin steigt ein. Die Türen bleiben einen Moment offen.*\n\nJONAS: Samstag also.\n\n*Martin antwortet nicht, setzt sich aber ans Fenster auf Jonas' Seite. Die Türen schließen sich. Jonas steht allein unter dem Dach, jetzt ganz.*",
+  "usage": {
+    "in": 126,
+    "out": 1860,
+    "thinking": 1018
+  },
+  "costUsd": 0.037704,
+  "finish": "end_turn",
+  "reportedModel": "claude-opus-5-5",
+  "upstream": null,
+  "latencyMs": 16015,
+  "meta": [
+    "heading"
+  ],
+  "at": "2026-12-09T23:28:24.811Z"
+}

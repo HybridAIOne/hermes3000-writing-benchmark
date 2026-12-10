@@ -1,0 +1,112 @@
+{
+  "task": "lit-continue",
+  "judge": "gemini",
+  "judgeFamily": "google",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "C": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "D": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "E": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 9,
+        "fehler": [
+          "„das Wasser der Elbe zog bereits dunkle Ränder über die Sohlenränder.“ (Wortwiederholung „Ränder“ / unlogisch: er steht oben auf dem Anleger, nicht im Elbwasser)",
+          "„das dicke Drahtseil hoch über ihnen surrte im Wind.“ (Sachlich zweifelhaft für die Elbe, wo Gierseilfähren mit Hochseil wegen der Berufsschifffahrt nicht funktionieren, z. B. hat die Fähre Tanja ein Grundseil und Motor)",
+          "„seine Haltung war die eines Mannes, der gewohnt war, dass Räume leiser wurden, wenn er sie betrat. Nur war die Elbe kein Konferenzraum.“ (Abgegriffenes Klischee)",
+          "„„Komm rein“, sagte sie nicht.“ (Stilistisch manieriert)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 5,
+        "fehler": [
+          "„Sie nahm die Leine vom Poller und legte sie ordentlich auf die Klampe.“ (Direkter Widerspruch zum letzten Satz der Vorgabe, in dem sie die Leine gerade erst am Poller festgemacht hat; zudem bliebe die Fähre dann ungesichert)",
+          "„„Der Mechaniker meinte, es lohnt sich nicht mehr“, sagte er.“ (Unplausibel: Woher weiß der gerade angereiste Sohn aus München, was der lokale Mechaniker gesagt hat?)",
+          "„„Das Boot ist keine Fähre, wenn es nicht fährt.““ (Logikbruch: Im Vorspann hat die Fähre gerade erst angelegt, sie ist also eben noch gefahren)",
+          "„„Seit gestern Abend.““ (Widerspricht dem Sinn der Vorgabe, nach der er unangekündigt anreist und noch mit dem Rollkoffer am Anleger steht)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 6,
+        "fehler": [
+          "„„Viel Verkehr?“ – „Hinter Hannover.“ ... „Hast du was gegessen?“, fragte sie. – „Im Zug.““ (Grobe Inkonsistenz: Erst berichtet er von Stau auf der Autobahn bei Hannover, fünf Sätze später ist er mit dem Zug angereist)",
+          "„Dann nahm sie die Kurbel. ... Sie kurbelte weiter.“ (Sachlich absurd: Eine Elbfähre, auf die Lieferwagen passen, lässt sich nicht von einer 61-Jährigen per Handkurbel über den Strom kurbeln)",
+          "„Nicht nach Zug. Nicht nach einer Nacht unterwegs.“ (Widerspricht ebenfalls seiner späteren Aussage „Im Zug“ und der Fahrzeit von sieben Stunden)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "„Der Hilfsmotor im Steuerhaus schwieg schon seit dem Herbst.“ (Ein Schiffsmotor befindet sich im Rumpf oder im Motorraum, nicht im Steuerhaus)",
+          "„Sie ging an ihm vorbei, um die Kette vor die Auffahrt zu hängen.“ (Unklarer Standpunkt: Jonas steht auf den Bohlen des Anlegers, die Kette hängt auf der Fähre; wenn sie an ihm vorbei zur Kette geht, müsste er bereits an Bord sein, obwohl er einen Satz zuvor noch vor der Rampe gezögert hat)",
+          "„Eine halbe Stunde zu früh, dachte sie, das hatte sie noch nie gemacht.“ (Erklärt die Pointe am Ende zu direkt, statt sie nur zu zeigen)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 8,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "Typografisch falsche Schluss-Anführungszeichen (Zollzeichen \" statt “) im gesamten Text, z. B. „Der läuft\"",
+          "„genau dorthin, wo Henning immer die Thermoskanne abgestellt hatte.“ (Bildlich schief: Man stellt keine Thermoskanne draußen auf dem Deckboden neben dem Steuerhaus ab, wo ein Rollkoffer steht)"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "E",
+      "A",
+      "D",
+      "C",
+      "B"
+    ]
+  },
+  "usage": {
+    "in": 4576,
+    "out": 1129,
+    "thinking": 0
+  },
+  "costUsd": 0.020442
+}

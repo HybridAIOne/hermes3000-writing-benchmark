@@ -1,0 +1,110 @@
+{
+  "task": "en-scene",
+  "judge": "sol",
+  "judgeFamily": "openai",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "C": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "D": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "E": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 10,
+        "stil": 7,
+        "aufgabe": 9,
+        "fehler": [
+          "„the dregs of black coffee gone cold enough to form a smooth, unbroken skin across the surface“: Das Schlussbild beruht auf einer fragwürdigen Materialbeobachtung. Eine geschlossene, durch Abkühlung entstandene Haut ist bei schwarzem Kaffee zumindest erklärungsbedürftig.",
+          "„Her voice sounded thin, stripped down by the floor's recirculated air“: Die metaphorische Wirkung der Umluft auf die Stimme bleibt unpräzise und wirkt stärker formuliert als beobachtet.",
+          "„He didn't look frantic enough for the trauma bay, nor hollowed-out enough for the ICU waiting rooms“: Die schematische Zuordnung äußerer Gefühlszustände zu Krankenhausbereichen erklärt den Fremden über vertraute Leidensbilder, statt ihn individuell sichtbar zu machen."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [
+          "„He had left room beside him, though the chapel was empty“: Die Formulierung schreibt seiner Platzwahl bereits eine Absicht zu. Das lenkt die ansonsten angenehm offene Beobachtung etwas stark.",
+          "„it held the shape of a crooked comma“: Das sorgfältig gesetzte literarische Vergleichsbild macht den Schluss geringfügig demonstrativer als die sehr unaufdringliche Szene davor."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 10,
+        "fehler": [
+          "„It blinked once, then steadied“: Die flackernde elektrische Kerze ist ein vertrautes Unheimlichkeitssignal. Sie unterläuft die ansonsten nüchterne Zurückhaltung.",
+          "„There was a pale band on one wrist where a watch had been“: Ein weiteres bedeutungsträchtig angebotenes Detail, das neben Licht, Infusionsleitung und Klemmbrett die Szene mit möglichen Hinweisen überfrachtet.",
+          "„The top page slid forward, its corner hanging over the edge. In the window, the parking garage lights made six white squares in the dark“: Zwei konkurrierende Schlussbilder hintereinander; das zweite bündelt die Szene nicht, sondern wechselt noch einmal das Motiv."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 10,
+        "fehler": [
+          "„You have a few minutes left. You should sit“: Die doppeldeutige Zeitansage bedient recht deutlich das bekannte Muster des rätselhaften Fremden mit überlegenem Wissen.",
+          "„ten minutes of unmeasured quiet“: Der Gegensatz zwischen exakt bemessener Auszeit und „unmeasured“ wirkt gewollt; für die konkrete Erschöpfung der Figur bleibt die Wendung abstrakt.",
+          "„the spiral-bound prayer book lay open to a blank page, its pen tethered to the edge by a length of beaded silver chain“: Das ausführlich arrangierte Schlussstillleben hat nur eine schwache Verbindung zur vorausgehenden Begegnung und wirkt deshalb eher dekorativ als zwingend."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 10,
+        "fehler": [
+          "„March was a hallway with no end“: Ein geläufiges Erschöpfungsbild; gerade angesichts der ausdrücklichen Klischeevermeidung wäre eine individuellere Wahrnehmung nötig.",
+          "„which she did when she needed something to go right“: Der Nachsatz erklärt die psychologische Bedeutung des Schälens, die die Handlung selbst bereits vermitteln könnte.",
+          "„He said it the way people report weather“: Eine vertraute Vergleichsformel für nüchternes Sprechen über emotional Belastendes; weniger präzise als die konkreten Gesten des Textes."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "B",
+      "E",
+      "C",
+      "D",
+      "A"
+    ]
+  },
+  "usage": {
+    "in": 2131,
+    "out": 1510,
+    "thinking": 512
+  },
+  "costUsd": 0.019362
+}

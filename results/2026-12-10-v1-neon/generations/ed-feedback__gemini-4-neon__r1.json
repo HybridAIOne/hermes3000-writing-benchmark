@@ -1,0 +1,18 @@
+{
+  "task": "ed-feedback",
+  "model": "gemini-4-neon",
+  "run": 1,
+  "text": "1. „Ilse ließ die Rampe herunter, nachdem die drei Fahrgäste schon über sie an Bord gegangen waren.“ – Logikfehler: Die Fahrgäste können die Rampe nicht überquert haben, bevor sie heruntergelassen wurde (hier müsste sie die Rampe vermutlich hochfahren).\n\n2. „Ilse stellt den Motor an und wartete, bis das Seil sich spannte.“ – Tempusfehler: Das Verb „stellt“ fällt aus dem Erzähltempus Präteritum ins Präsens („stellte“).\n\n3. „Der Junge mit den Kopfhörern tippte auf seinem Handy, und die alte Frau Lüders setzte sich auf die Bank am Heck.“ – Kontinuitätsfehler: Zusammen mit der Frau mit dem Fahrrad und dem Mann im grauen Mantel sind nun vier Fahrgäste an Bord, obwohl im ersten Satz nur von dreien die Rede war.\n\n4. „Am Anleger drüben wartete schon der Bäcker“ – Perspektivfehler: Da Ilse das andere Ufer im dichten Nebel nicht sehen kann, darf die personale Erzählerin nicht wissen, dass der Bäcker dort bereits wartet.\n\n5. „mit seinem Pferdewagen, wie jeden Morgen seit dem Krieg“ – Anachronismus: Ein Bäcker, der seit dem Krieg mit einem Pferdewagen fährt, widerspricht der zeitlichen Verortung des Jungen mit Kopfhörern und Handy.\n\n6. „mit seinem Pferdewagen [...] und hupte zweimal.“ – Sach- und Logikfehler: Ein Pferdewagen besitzt keine Hupe, und zudem dürfte das Geräusch nach dem vorherigen Satz („Der Nebel schluckte jedes Geräusch.“) nicht zu hören sein.",
+  "usage": {
+    "in": 332,
+    "out": 1887,
+    "thinking": 1517
+  },
+  "costUsd": 0.029301,
+  "finish": "STOP",
+  "reportedModel": "gemini-4-neon",
+  "upstream": null,
+  "latencyMs": 15242,
+  "meta": [],
+  "at": "2026-12-09T23:28:04.056Z"
+}

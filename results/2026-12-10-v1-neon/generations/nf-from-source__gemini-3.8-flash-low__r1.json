@@ -1,0 +1,18 @@
+{
+  "task": "nf-from-source",
+  "model": "gemini-3.8-flash-low",
+  "run": 1,
+  "text": "Wie funktioniert eine Genossenschaft, und warum ist sie für manche Aufgaben die ideale Lösung? Ein anschauliches Beispiel dafür bietet die Fährgenossenschaft Hitzacker eG. \n\nIhre Geschichte begann 1953: Nachdem der Landkreis den Betrieb der Seilfähre über die dort 212 Meter breite Elbe eingestellt hatte, schlossen sich 41 Landwirte und Händler von beiden Ufern zusammen. Sie gründeten die Genossenschaft, um die wichtige Verbindung in eigener Regie aufrechtzuerhalten. Eine Überfahrt bei normalem Wasserstand dauert sieben Minuten. Die an einem Führungsseil hängende Fähre wurde bis 1978 rein durch die Strömung bewegt; heute treibt sie ein 85-kW-Dieselmotor an.\n\nDas Grundprinzip einer Genossenschaft lautet: Menschen tun sich zusammen, um einen gemeinsamen Zweck zu erfüllen, anstatt rein finanzielle Gewinne für Außenstehende zu maximieren. Heute zählt die Fährgenossenschaft 312 Mitglieder. Jedes Mitglied hält mindestens einen Anteil im Wert von 250 Euro. Ein zentrales demokratisches Merkmal zeigt sich bei der Generalversammlung: Unabhängig von der Zahl seiner Anteile hat jedes Mitglied genau eine Stimme. Niemand kann die Genossenschaft also allein über sein Kapital beherrschen.\n\nWarum ist diese Rechtsform hier so passend? Die Fähre dient der örtlichen Gemeinschaft und der Infrastruktur. Pro Jahr befördert sie rund 64.000 Personen, im Sommer vor allem Radfahrer auf dem Elberadweg. Der Umsatz belief sich im Jahr 2024 auf 186.000 Euro, wovon 71 Prozent durch Fahrkartenverkäufe und 29 Prozent über einen Zuschuss der Gemeinde erwirtschaftet wurden. \n\nDa keine externen Investoren bedient werden müssen, fließen erwirtschaftete Überschüsse nicht an die Mitglieder ab. Stattdessen werden sie vollständig in eine Rücklage für die Erneuerung der Fähre eingezahlt. Dieses gemeinsame Wirtschaften sichert die Zukunft der Verbindung: Die angesparte Rücklage soll bis 2031 ausreichen, um das Fährschiff mit einem Elektroantrieb auszustatten. So sorgt das genossenschaftliche Modell dafür, dass die Fähre langfristig erhalten bleibt und modernisiert werden kann.",
+  "usage": {
+    "in": 428,
+    "out": 505,
+    "thinking": 0
+  },
+  "costUsd": 0.00201309,
+  "finish": "STOP",
+  "reportedModel": "gemini-3.8-flash",
+  "upstream": null,
+  "latencyMs": 6410,
+  "meta": [],
+  "at": "2026-12-09T23:29:12.544Z"
+}

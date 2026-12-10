@@ -23,6 +23,8 @@ Details: [METHODOLOGY.md](METHODOLOGY.md).
 
 **Latest: final 2026-10-18** — [short version](results/2026-10-18-v1-final/SUMMARY.md) · [Kurzfassung](results/2026-10-18-v1-final/ZUSAMMENFASSUNG.md) · [full report](results/2026-10-18-v1-final/report.md). In German literary prose and non-fiction GPT-6.1 Sol and Claude Opus 5.5 lead with overlapping intervals; Sol costs about a fifth as much per page. The best copy-editor is the open-weight Kimi K3. GPT-6 Luna takes fourth place at a fourteenth of Sol's cost. Preliminary round with all 14 models: [`2026-10-17-v1-prelim-r2`](results/2026-10-17-v1-prelim-r2/report.md) (long list in the short version).
 
+**Added 2026-12-10: Gemini 4 Neon** — preliminary round against Sol, Opus, Luna and Gemini 3.8 Flash, one sample per task: [`2026-12-10-v1-neon`](results/2026-12-10-v1-neon/report.md). Neon (thinking low) ranks third in German literary prose and non-fiction, behind Sol and Opus and slightly ahead of Luna (overlapping intervals), scores 85 % in copy-editing, and costs 2.61 cents per standard page (Sol 0.85). Adding a model changes the benchmark fingerprint (`models.yaml` is part of it); earlier runs keep theirs.
+
 Each run lives in [`results/`](results/) with its report, every text and every verdict, a blind
 reading page and a manifest naming the benchmark fingerprint, models, judges and code commit.
 

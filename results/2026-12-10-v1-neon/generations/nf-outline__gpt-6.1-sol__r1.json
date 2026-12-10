@@ -1,0 +1,20 @@
+{
+  "task": "nf-outline",
+  "model": "gpt-6.1-sol",
+  "run": 1,
+  "text": "# Führen ohne Titel\n## Gliederung\n\n1. **Dein erster Tag: erst verstehen, dann verändern**  \n   Du erfährst, wie du im Team ankommst, zuhörst und dir ein Bild vom Arbeitsalltag machst, ohne sofort alles umzukrempeln.\n\n2. **Dein Auftrag: Wofür bist du verantwortlich?**  \n   Du klärst mit deiner Führungskraft und deinem Team, was von dir erwartet wird, was du entscheiden darfst und wo du Rückendeckung brauchst.\n\n3. **Nicht alles geht gleichzeitig: Prioritäten setzen**  \n   Du lernst, aus vollen Auftragsbüchern, knappen Kapazitäten und widersprüchlichen Wünschen eine realistische Reihenfolge für die Arbeit abzuleiten.\n\n4. **Arbeit abgeben, Verantwortung übergeben**  \n   Du verteilst Aufgaben so, dass Zuständigkeiten, Spielräume und Ergebnisse klar sind, ohne jeden Handgriff zu kontrollieren.\n\n5. **Den Alltag verlässlich organisieren**  \n   Du schaffst mit kurzen Absprachen, klaren Übergaben und wenigen sinnvollen Besprechungen einen Arbeitsrhythmus, der das Team entlastet.\n\n6. **Menschen beim Lernen unterstützen**  \n   Du erkennst, wer welche Anleitung oder Übung braucht, und hilfst deinen Mitarbeitenden, Aufgaben zunehmend selbstständig zu bewältigen.\n\n7. **Schwierige Gespräche führen, statt sie aufzuschieben**  \n   Du sprichst Fehler, unzuverlässige Arbeit und Konflikte konkret an, hörst die andere Seite und vereinbarst verbindliche nächste Schritte.\n\n8. **Dich selbst nicht aufreiben**  \n   Du setzt Grenzen gegenüber ständiger Erreichbarkeit, fremden Erwartungen und dem eigenen Anspruch, jedes Problem persönlich lösen zu müssen.\n\n9. **Deine Haltung: Wie willst du führen?**  \n   Du entwickelst aus deinen Erfahrungen eigene Maßstäbe für faire Entscheidungen, den Umgang mit Macht und das Eingestehen eigener Fehler.",
+  "usage": {
+    "in": 123,
+    "out": 567,
+    "thinking": 142
+  },
+  "costUsd": 0.005916,
+  "finish": "stop",
+  "reportedModel": "gpt-6.1-sol",
+  "upstream": null,
+  "latencyMs": 19055,
+  "meta": [
+    "heading"
+  ],
+  "at": "2026-12-09T23:30:20.603Z"
+}

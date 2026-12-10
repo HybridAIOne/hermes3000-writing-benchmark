@@ -1,0 +1,18 @@
+{
+  "task": "nf-from-source",
+  "model": "gpt-6-luna",
+  "run": 1,
+  "text": "Als der Landkreis den Betrieb der Seilfähre einstellte, gründeten 1953 insgesamt 41 Landwirte und Händler von beiden Elbufern die Fährgenossenschaft Hitzacker eG. Sie übernahmen damit gemeinsam die Verantwortung für eine Verbindung, die den Fluss an einer 212 Meter breiten Stelle überquert. Bei normalem Wasserstand dauert die Fahrt sieben Minuten. Heute befördert die Fähre rund 64.000 Personen im Jahr, im Sommer vor allem Radfahrer auf dem Elberadweg.\n\nEine Genossenschaft gehört ihren Mitgliedern. Bei der Fährgenossenschaft sind es heute 312. Jedes Mitglied muss mindestens einen Geschäftsanteil von 250 Euro halten. In der Generalversammlung hat jedes Mitglied eine Stimme – unabhängig davon, wie viele Anteile es besitzt. So ist die Mitbestimmung nicht davon abhängig, wer das meiste Geld eingebracht hat. Die Mitglieder können gemeinsam über die Angelegenheiten ihrer Genossenschaft entscheiden.\n\nAuch wirtschaftliche Überschüsse dienen dem gemeinsamen Zweck: Sie werden nicht an die Mitglieder ausgeschüttet, sondern in eine Rücklage für die Erneuerung der Fähre eingezahlt. Das ist wichtig, weil der Betrieb langfristige Investitionen erfordert. Die Rücklage soll bis 2031 ausreichen, um einen Elektroantrieb einzubauen. Die Fähre hängt an einem Führungsseil und wird heute von einem 85-kW-Dieselmotor angetrieben; bis 1978 bewegte sie allein die Strömung.\n\nDie Genossenschaft ist für diese Fähre eine passende Rechtsform, weil sie den Betrieb in gemeinschaftliche Hände legt und die Kosten und Verantwortung auf viele Mitglieder verteilt. Zugleich können Mitglieder mit gleichen Stimmrechten über die gemeinsame Einrichtung bestimmen. Die Einnahmen stammen 2024 zu 71 Prozent aus Fahrkartenverkäufen; 29 Prozent waren ein Zuschuss der Gemeinde. Die Fähre verbindet damit nicht nur die beiden Elbufer, sondern beruht auch auf dem Zusammenwirken ihrer Mitglieder und der Gemeinde.",
+  "usage": {
+    "in": 402,
+    "out": 543,
+    "thinking": 114
+  },
+  "costUsd": 0.0003117,
+  "finish": "stop",
+  "reportedModel": "gpt-6-luna",
+  "upstream": null,
+  "latencyMs": 4496,
+  "meta": [],
+  "at": "2026-12-09T23:29:44.160Z"
+}

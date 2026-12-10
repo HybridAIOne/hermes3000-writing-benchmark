@@ -1,0 +1,16 @@
+{
+  "task": "ctx-belmont-7",
+  "model": "gemini-3.8-flash-low",
+  "run": 1,
+  "judge": "gemini",
+  "verdict": {
+    "violated": [],
+    "evidence": []
+  },
+  "usage": {
+    "in": 2160,
+    "out": 22,
+    "thinking": 0
+  },
+  "costUsd": 0.00454
+}

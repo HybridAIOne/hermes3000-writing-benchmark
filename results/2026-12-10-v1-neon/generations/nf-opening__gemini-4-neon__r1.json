@@ -1,0 +1,18 @@
+{
+  "task": "nf-opening",
+  "model": "gemini-4-neon",
+  "run": 1,
+  "text": "Dienstagmorgen, kurz vor neun. Du schaust in die Projektliste und siehst sofort, dass die Zahlen von Stefan schon wieder fehlen. Eigentlich waren sie für Freitagmittag zugesagt. Die anderen im Team warten darauf, um endlich weiterzumachen, und langsam wird es eng mit dem Kundentermin.\n\nDein erster Impuls ist vertraut: Einfach schnell selbst zusammensuchen, dann ist Ruhe. Oder eine freundliche Mail schreiben – bloß kein Fass aufmachen. Stefan ist schließlich kein schlechter Kollege. Ihr holt euch morgens zusammen Kaffee, ihr lacht über dieselben Dinge, und auf dem Papier bist du nicht sein Vorgesetzter. Du kannst weder anordnen noch abmahnen, und du willst schon gar nicht wie jemand wirken, der sich plötzlich wichtigmacht.\n\nTrotzdem grummelt es in deinem Bauch. Du weißt genau, dass es nicht das erste Mal ist. Wenn du es heute wieder schweigend ausbügelst, sendest du ein deutliches Signal an die ganze Runde: Termine sind hier eher grobe Empfehlungen. Und genau an diesem Punkt stehst du vor der Hürde, vor der sich fast alle drücken, die ein Team ohne offiziellen Titel zusammenhalten. Du kommst nicht darum herum, das Thema direkt anzusprechen.\n\nSolche Gespräche fühlen sich selten angenehm an, erst recht nicht unter Kollegen auf Augenhöhe. Im Hinterkopf nagt die Sorge, das gute Verhältnis zu beschädigen, eine Abwehrreaktion auszulösen oder schlicht nicht ernst genommen zu werden. Also schiebt man sie auf, redet um den heißen Brei herum oder hofft, dass sich das Problem von selbst erledigt. Das tut es fast nie. Doch du brauchst keinen Chef-Sessel, um klar und fair zu bleiben – sondern nur ein gutes Handwerkszeug für den Moment, in dem ihr euch gegenübersitzt.",
+  "usage": {
+    "in": 187,
+    "out": 2254,
+    "thinking": 1860
+  },
+  "costUsd": 0.034371,
+  "finish": "STOP",
+  "reportedModel": "gemini-4-neon",
+  "upstream": null,
+  "latencyMs": 16890,
+  "meta": [],
+  "at": "2026-12-09T23:29:37.246Z"
+}

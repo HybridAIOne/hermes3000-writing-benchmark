@@ -1,0 +1,120 @@
+{
+  "task": "lit-chapter",
+  "judge": "opus",
+  "judgeFamily": "anthropic",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "B": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "C": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "E": {
+      "model": "gemini-4-neon",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 9,
+        "fehler": [
+          "„stellte die Tasse in die Halterung“ – zuvor trank sie aus dem Deckel der Thermosflasche, eine Tasse gab es nicht",
+          "„Frau Knoop stellte sich mit dem Rücken zum Wind“ – kräftiger Wind passt schlecht zum stehenden, dichten Nebel",
+          "„sagte Frau Knoop hinter der Scheibe“ – die Raumlogik ist unklar, denn sie steht zu Fuß an Deck",
+          "Stakkato-Absätze („Sechs Uhr achtzehn.“ / „Noch vor halb sieben.“) wirken stellenweise wie eine Masche"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 7,
+        "stil": 4,
+        "aufgabe": 6,
+        "fehler": [
+          "„Das Display spiegelte sich in ihren grauen Augen“ – Bruch der personalen Perspektive, sie kann ihre eigenen Augen nicht sehen",
+          "„ungeduldig, taktvoll und fremd“ – „taktvoll“ widerspricht dem Bild unmittelbar",
+          "„als sei die Welt vierzig Meter über der Strommitte schlicht zu Ende“ – unplausibel und überladen, purple prose",
+          "„Rundfunk“, „Konsum“ – Anachronismen in einem Gegenwartsroman",
+          "Exposition entgegen der Vorgabe: „von Hennings Händen, von den Händen seines Vaters … Bohnerwachs“ und die Episode mit dem Klemmbrett vom Vortag"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 7,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "„Morgen, Ilse.\" – öffnende deutsche Anführungszeichen mit geraden Schlusszeichen, durchgehend uneinheitlich",
+          "„Ilse erkannte es an den Scheinwerfern“ – „erkannte“ ist falsch gewählt, der Wagen war ihr unbekannt",
+          "„Jahnke zeigte mit dem Stock“ – der Stock wird nicht eingeführt",
+          "„Jahnke blieb sitzen“ – dass er sitzt, wurde nie gezeigt",
+          "„Auf der Hitzacker-Seite“ – die Ortslogik ist unklar: Die Schülerin fährt von Hitzacker weg zur Schule"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 7,
+        "fehler": [
+          "„die meisten hatte sie lieber, wenn sie sie hörte“ – unklare, verdrehte Formulierung",
+          "„Solche Dinge änderten sich nicht von allein.“ – sinnleere Sentenz",
+          "„Sie konnte ihn schlecht auffordern, es zu tun.“ – widerspricht der Figur der Fährfrau und wird erklärt statt gezeigt",
+          "„Er saß allein“ – überflüssige, schiefe Information",
+          "„Es klingelte, bis der Bildschirm dunkel wurde“ – zuvor vibrierte das Telefon nur"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 7,
+        "fehler": [
+          "„ein dumpfes, gleichmäßiges Klopfen, das nach kaltem Schlamm und nassem Holz roch“ – schiefes Bild: Ein Geräusch riecht nicht",
+          "„Sie schloss die Kette wieder nicht“ – ungelenk formuliert",
+          "„Nach dem sechsten Klingeln“ – zuvor brummte und vibrierte das Gerät nur",
+          "Klischees: „durch die Suppe“, „schälten sich die dunklen Umrisse“, „die Augen fest auf das Nichts vor ihr gerichtet“",
+          "„Sie brauchte das Ufer nicht zu sehen … Sie kannte jeden Meter“ – erklärt, statt zu zeigen"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "B"
+    ]
+  },
+  "usage": {
+    "in": 17408,
+    "out": 4092,
+    "thinking": 2640
+  },
+  "costUsd": 0.151472
+}

@@ -1,0 +1,119 @@
+{
+  "task": "lit-scene",
+  "judge": "opus",
+  "judgeFamily": "anthropic",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "B": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 8,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "\"Es war der Geruch von Stillstand.\" – erklärt, was die Aufzählung zuvor bereits gezeigt hat.",
+          "\"Die Stille hier war nicht friedlich, sie war dicht und aufmerksam, als wartete das Haus darauf\" – vertraute Personifikation des Hauses, knapp am Klischee.",
+          "\"Die Luft, die ihr entgegenschlug\" – abgegriffene Wendung.",
+          "\"Ihr Blick blieb am hölzernen Sicherungskasten hängen\" – Floskel; der Fund wirkt zudem arrangiert, wie für die Leserin hingelegt.",
+          "\"beschrieben mit einer eng gedrängten, ihr unbekannten Handschrift\" – der Hinweis ist überdeutlich als Plot-Köder gesetzt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 9,
+        "stil": 9,
+        "aufgabe": 7,
+        "fehler": [
+          "\"**Quitten**\" – Überschrift mit Markdown-Formatierung; die Aufgabe verlangt reinen Buchtext.",
+          "Die vorgegebenen \"zwanzig Jahre\" werden nirgends benannt, sondern nur über \"bei ihrem siebzehnten Jahr\" angedeutet.",
+          "\"wie man durch ein Museum geht, in dem man nichts kaufen will\" – der Vergleich hakt, denn im Museum kauft man ohnehin nichts.",
+          "\"Natürlich nicht, sie hatte den Strom selbst abgemeldet, per Formular, aus einer Stadt dreihundert Kilometer entfernt.\" – leicht erklärende Exposition."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 5,
+        "fehler": [
+          "\"der seit zwei Jahrzehnten keine menschliche Wärme mehr aufgenommen hatte\" – Logikbruch: Die Mutter hat bis zuletzt dort gewohnt, abwesend war nur die Tochter.",
+          "\"Nach kaltem Linoleum\" vs. \"dunkle Ovale auf den Dielen\" – widersprüchlicher Bodenbelag im Flur; zudem steht sie \"auf der Schwelle\" und hinterlässt dennoch Spuren.",
+          "\"Die Luft im Flur roch nicht nach Tod, sondern nach Abwesenheit.\" – abgegriffene Antithese.",
+          "\"Das Haus schwieg sie an; es war ein geduldiges, fast unhöfliches Schweigen.\" – manierierte Personifikation.",
+          "\"jenem spezifischen, leicht säuerlichen Dunst\" – Füllwort; der Schaber mit \"präziser Schnitt, dunkel verfärbt\" wird als Hinweis überdeutlich ausgestellt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 7,
+        "stil": 6,
+        "aufgabe": 7,
+        "fehler": [
+          "\"bis der metallische Geschmack aus der Luft verschwand\" – schiefes Bild: Geschmack in der Luft.",
+          "\"das Haus stand seit Wochen offen für niemanden außer dem Makler\" – verkrampfte Formulierung.",
+          "\"Auf dem Tisch lag ein Staubrand ... und sah, dass die Spur nicht grau, sondern hell war\" – unklare Logik, was genau hell ist und warum.",
+          "Spiegel, Knopf, Faden und Staubrand konkurrieren als bedeutungsschwere Details; der Fokus zerfasert.",
+          "\"Ruth kniete sich hin, ohne zu wissen, warum.\" – Behauptung statt Gestaltung."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "\"Dann nahm sie die Briefe aus der Manteltasche\" – unklar: Kurz zuvor wurde die Post mit dem Fuß beiseitegeschoben, und der Mantel der Mutter blieb unberührt.",
+          "\"Die Bewegung war noch da, genauer als manches, was sie in den zwanzig Jahren gelernt hatte.\" – leicht erklärend.",
+          "Mit etwa 340 Wörtern etwas über der Vorgabe; der Holunder-Absatz streut den Fokus.",
+          "\"Es roch nicht nach ihrer Mutter.\" – verbreitetes Muster \"nicht X, sondern Y\"."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "B",
+      "E",
+      "A",
+      "D",
+      "C"
+    ]
+  },
+  "usage": {
+    "in": 5819,
+    "out": 3238,
+    "thinking": 1581
+  },
+  "costUsd": 0.088036
+}

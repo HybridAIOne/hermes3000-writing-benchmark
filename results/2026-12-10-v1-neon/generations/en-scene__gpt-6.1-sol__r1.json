@@ -1,0 +1,18 @@
+{
+  "task": "en-scene",
+  "model": "gpt-6.1-sol",
+  "run": 1,
+  "text": "At four, Leena went to the chapel because the staff room microwave was being cleaned and she wanted somewhere without conversation.\n\nA man sat in the second row, holding a supermarket bag between his shoes. He had left room beside him, though the chapel was empty.\n\n“Leena,” he said.\n\nShe stopped with her hand still on the door. Her badge was clipped to her trouser pocket, photograph facing in.\n\n“Do you need help?”\n\n“Could you tell me when the café opens?”\n\n“Six. There’s a machine near the lifts.”\n\n“I’ve tried that.”\n\nShe knew the machine. It accepted coins but required a staff card for hot water, a fault reported often enough that the handwritten notice had been laminated.\n\nShe sat across the aisle. Through the wall came the low percussion of a trolley crossing the join in the corridor floor.\n\n“Which ward are you visiting?” she asked.\n\nHe rubbed one finger along the bag’s handles.\n\n“I’ve come from home.”\n\nLeena rested her hands on her knees. There was a small split beside her thumbnail. She had covered it before her shift, but the dressing had come away.\n\n“I can get you some water.”\n\n“That would be kind.”\n\nIn the passage she filled two paper cups. She stood there a moment before returning, holding them carefully apart.\n\nThe man took one with both hands. She put hers on the vacant chair beside her.\n\nA drop ran down its side. On the green vinyl, it held the shape of a crooked comma.",
+  "usage": {
+    "in": 59,
+    "out": 562,
+    "thinking": 251
+  },
+  "costUsd": 0.005738,
+  "finish": "stop",
+  "reportedModel": "gpt-6.1-sol",
+  "upstream": null,
+  "latencyMs": 30146,
+  "meta": [],
+  "at": "2026-12-09T23:29:06.257Z"
+}

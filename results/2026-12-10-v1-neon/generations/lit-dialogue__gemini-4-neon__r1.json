@@ -1,0 +1,18 @@
+{
+  "task": "lit-dialogue",
+  "model": "gemini-4-neon",
+  "run": 1,
+  "text": "*Ein kleines Café. MARA sitzt bereits an einem Ecktisch, vor ihr ein halbvoller Kaffee. JONAS kommt herein, zögert kurz, geht dann auf den Tisch zu.*\n\nJONAS: Hey.\n\nMARA: *(blickt auf, lächelt kurz)* Hey. Du bist pünktlich.\n\nJONAS: *(setzt sich, zieht die Jacke nicht aus)* Ich wollte dich nicht warten lassen.\n\nMARA: Das wäre auch mal was Neues gewesen. *(Pause)* Kaffee?\n\nJONAS: Nein, danke. Ich bleibe nicht lange.\n\nMARA: *(dreht ihre Tasse)* Klar. Du hast ja immer viel zu tun.\n\nJONAS: Es ist gerade einfach viel los. Im Büro. Und so.\n\nMARA: „Und so.“ Verstehe.\n\n*Stille. Eine Kellnerin geht vorbei. Beide schauen ihr nach.*\n\nJONAS: Du siehst gut aus. Neue Frisur?\n\nMARA: Die ist seit Oktober so.\n\nJONAS: *(räuspert sich)* Stimmt. Lange her.\n\nMARA: Fünf Monate und zwei Wochen.\n\nJONAS: Du zählst?\n\nMARA: Ich habe einfach ein gutes Gedächtnis, Jonas. Für Daten. Und für Dinge, die Leute sagen.\n\nJONAS: *(sieht sie zum ersten Mal direkt an)* Mara, ich…\n\nMARA: *(unterbricht ihn sanft)* Wie geht es deiner Schwester?\n\nJONAS: *(schluckt, lehnt sich zurück)* Gut. Sie fragt oft nach dir.\n\nMARA: Sag ihr, es geht mir gut.\n\nJONAS: Das werde ich. *(Er legt seine Hände auf den Tisch, dann zieht er sie wieder zurück.)* Ich dachte, wir könnten einfach… mal wieder reden.\n\nMARA: Das tun wir doch gerade.\n\nJONAS: Ja. *(Er steht auf.)* Es war schön, dich zu sehen, Mara.\n\nMARA: *(bleibt sitzen, schaut in ihre Tasse)* Mach’s gut, Jonas.",
+  "usage": {
+    "in": 96,
+    "out": 2869,
+    "thinking": 2430
+  },
+  "costUsd": 0.043323,
+  "finish": "STOP",
+  "reportedModel": "gemini-4-neon",
+  "upstream": null,
+  "latencyMs": 19677,
+  "meta": [],
+  "at": "2026-12-09T23:29:14.198Z"
+}

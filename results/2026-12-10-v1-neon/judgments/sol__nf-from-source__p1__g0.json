@@ -1,0 +1,132 @@
+{
+  "task": "nf-from-source",
+  "judge": "sol",
+  "judgeFamily": "openai",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "C": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "D": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "E": {
+      "model": "gemini-4-neon",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 8,
+        "fehler": [
+          "„Die Genossenschaft sichert diesen Zweck auf Dauer“: Das ist ein unbelegtes Erfolgsversprechen. Beschrieben werden können die Voraussetzungen für langfristigen Betrieb, nicht dessen Garantie.",
+          "„Wer mehr Geld einbringt, erhält also nicht mehr Einfluss.“: Belegt ist nur, dass zusätzliche Anteile keine zusätzlichen Stimmen verschaffen. Einfluss ist ein weitergehender Begriff.",
+          "„Grundgedanke jeder Genossenschaft: Menschen mit einem gemeinsamen Anliegen organisieren selbst, was keiner allein leisten kann.“: Die Unmöglichkeit einer individuellen Lösung ist keine notwendige Voraussetzung einer Genossenschaft; die Erklärung verallgemeinert zu stark.",
+          "„Ihr Zweck ist nicht der Gewinn, sondern die Verbindung zwischen zwei Ufern.“: Die Quelle belegt den Verzicht auf Ausschüttungen, nicht einen grundsätzlichen Gegensatz zwischen Gewinn und Betriebszweck."
+        ],
+        "unsupported": [
+          "„Wer mehr Geld einbringt, erhält also nicht mehr Einfluss.“: Die Quelle garantiert gleiche Stimmrechte, nicht gleichen Einfluss in jeder Hinsicht.",
+          "„Ihr Zweck ist nicht der Gewinn“: Eine solche ausdrückliche Zweckbestimmung enthält die Quelle nicht.",
+          "„Die Genossenschaft sichert diesen Zweck auf Dauer“: Der dauerhafte Fortbestand ist nicht belegt."
+        ],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 9,
+        "fehler": [
+          "„die Kosten und Verantwortung auf viele Mitglieder verteilt“: Die finanzielle Beteiligung der Mitglieder ist belegt, eine Verteilung der Betriebskosten auf sie dagegen nicht. Als Finanzierungsquellen nennt die Quelle Fahrkarten und Gemeindezuschuss.",
+          "„Die Einnahmen stammen 2024 […] waren ein Zuschuss“: Der Wechsel zwischen Präsens und Vergangenheit innerhalb derselben Aussage ist redaktionell unsauber.",
+          "„Die Mitglieder können gemeinsam über die Angelegenheiten ihrer Genossenschaft entscheiden.“: Wiederholt weitgehend die unmittelbar zuvor erläuterte Mitbestimmung.",
+          "„Die Fähre verbindet damit nicht nur die beiden Elbufer, sondern beruht auch auf dem Zusammenwirken ihrer Mitglieder und der Gemeinde.“: Die Schlussfigur verbindet zwei unterschiedlich gelagerte Aussagen und bleibt gegenüber der vorherigen Erklärung wenig ergiebig."
+        ],
+        "unsupported": [
+          "„die Kosten […] auf viele Mitglieder verteilt“: Dass die Mitglieder die Betriebskosten untereinander tragen, geht aus der Quelle nicht hervor."
+        ],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [
+          "„Finanzielle Beteiligung und demokratische Mitentscheidung bilden hier die Grundlage des gemeinsamen Betriebs.“: Der abstrakte Zusammenfassungssatz wiederholt die bereits anschaulich erklärten Regeln.",
+          "„Von 186.000 Euro Umsatz im Jahr 2024 entfielen darauf 71 beziehungsweise 29 Prozent.“: Korrekt, aber für Leserinnen und Leser ohne Vorwissen wäre die unmittelbare Zuordnung jedes Prozentsatzes zu seiner Einnahmequelle leichter erfassbar."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 10,
+        "stil": 7,
+        "aufgabe": 6,
+        "fehler": [
+          "„Da keine externen Investoren bedient werden müssen, fließen erwirtschaftete Überschüsse nicht an die Mitglieder ab.“: Weder die Behauptung über externe Investoren noch der behauptete Kausalzusammenhang ist belegt. Zudem erklärt die Nichtbedienung externer Investoren nicht den Verzicht auf Ausschüttungen an Mitglieder.",
+          "„So sorgt das genossenschaftliche Modell dafür, dass die Fähre langfristig erhalten bleibt und modernisiert werden kann.“: Macht aus einer Finanzierungsregel und einem Investitionsziel eine Erfolgsgarantie.",
+          "„anstatt rein finanzielle Gewinne für Außenstehende zu maximieren“: Führt einen unnötigen, wertenden Gegensatz ein und erklärt die Rechtsform über ein Zerrbild anderer Unternehmen.",
+          "„für manche Aufgaben die ideale Lösung“: Der Superlativ wird weder begründet noch benötigt; gefragt ist die Eignung für diesen konkreten Betrieb.",
+          "„Warum ist diese Rechtsform hier so passend?“: Nach der einleitenden Frage eine weitere didaktische Ankündigung, wo eine direkte Erklärung straffer wäre."
+        ],
+        "unsupported": [
+          "„Da keine externen Investoren bedient werden müssen“: Die Quelle enthält keine Angaben über externe Investoren oder entsprechende Verpflichtungen.",
+          "„Da keine externen Investoren bedient werden müssen, fließen erwirtschaftete Überschüsse nicht an die Mitglieder ab.“: Die angegebene Ursache für den Ausschüttungsverzicht steht nicht in der Quelle.",
+          "„Dieses gemeinsame Wirtschaften sichert die Zukunft der Verbindung“: Eine gesicherte Zukunft lässt sich aus dem Material nicht ableiten.",
+          "„So sorgt das genossenschaftliche Modell dafür, dass die Fähre langfristig erhalten bleibt und modernisiert werden kann.“: Belegt ist ein Rücklagenziel bis 2031, nicht der garantierte langfristige Erhalt samt Modernisierung."
+        ],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "„Einzelne können das Unternehmen also nicht einfach dominieren.“: Gleiches Stimmrecht verhindert keine Dominanz durch andere Formen von Einfluss. Die Schlussfolgerung reicht über die belegte Regel hinaus.",
+          "„So bleibt das Geld im Unternehmen und sichert den Betrieb langfristig“: Der Verbleib der Überschüsse ist belegt, die langfristige Sicherung des Betriebs nicht.",
+          "„41 Landwirte und Händler […] wollten das nicht hinnehmen“: Schreibt den Gründern eine konkrete innere Haltung zu, die das Quellmaterial nicht überliefert.",
+          "„weil hier nicht der schnelle Gewinn im Vordergrund steht“: Führt eine nicht belegte Aussage über die Gewinnorientierung ein; präziser wäre der belegte Vorrang der Rücklagenbildung vor Ausschüttungen.",
+          "„Wie eine Genossenschaft funktioniert, lässt sich gut am Beispiel […] verstehen.“: Austauschbarer Ankündigungssatz, der den eigentlichen Einstieg verzögert."
+        ],
+        "unsupported": [
+          "„41 Landwirte und Händler von beiden Elbufern wollten das nicht hinnehmen“: Diese konkrete Motivation beziehungsweise Haltung wird in der Quelle nicht genannt.",
+          "„Einzelne können das Unternehmen also nicht einfach dominieren.“: Die Quelle belegt lediglich eine Stimme je Mitglied.",
+          "„weil hier nicht der schnelle Gewinn im Vordergrund steht“: Über kurzfristige Gewinnorientierung macht die Quelle keine Aussage.",
+          "„sichert den Betrieb langfristig“: Die langfristige Betriebssicherheit ist durch die angegebenen Rücklagenregeln und Planungen nicht nachgewiesen."
+        ],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "C",
+      "B",
+      "A",
+      "E",
+      "D"
+    ]
+  },
+  "usage": {
+    "in": 3218,
+    "out": 2112,
+    "thinking": 512
+  },
+  "costUsd": 0.027556
+}

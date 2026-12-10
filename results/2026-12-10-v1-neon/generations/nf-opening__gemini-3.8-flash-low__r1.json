@@ -1,0 +1,18 @@
+{
+  "task": "nf-opening",
+  "model": "gemini-3.8-flash-low",
+  "run": 1,
+  "text": "Dein Kaffee ist längst kalt, aber du starrst immer noch auf die Tasse. In zwanzig Minuten sitzt Markus dir gegenüber. Eigentlich versteht ihr euch gut, ihr habt letzte Woche noch zusammen an der Kaffeemaschine über die Bundesliga geflachst. Aber heute geht es nicht um Fußball. Heute geht es darum, dass Markus seit drei Wochen die Übergabefristen an die Spedition reißt. Die Kollegen aus der Logistik schieben seinetwegen Überstunden, die Stimmung im Lager kippt, und alle schauen dich an. Nicht, weil du sein Chef wärst – auf dem Papier seid ihr gleichgestellt. Sondern weil du derjenige bist, der den Hut für das Projekt aufhat. \n\nGenau hier beginnt das Ziehen in deiner Magengegend. Du weißt, dass du das Thema ansprechen musst. Weglächeln funktioniert nicht mehr, dafür ist der Schaden schon zu groß. Aber wie sagst du einem geschätzten Kollegen, dass er gerade das ganze Team ausbremst, ohne dass er sofort auf stur schaltet oder eure Zusammenarbeit dauerhaft vergiftet wird? Die Versuchung ist groß, das Gespräch weichzuspülen. Ein bisschen Smalltalk, die Kritik in zwei Komplimente verpacken – diese typische Sandwich-Methode, die wir alle mal irgendwo aufgeschnappt haben – und hoffen, dass er die Botschaft zwischen den Zeilen versteht. Lass es. Das funktioniert fast nie. Wenn du ohne disziplinarische Macht führst, brauchst du keine Schmeicheleien, sondern Klarheit. Schwierige Gespräche sind kein notwendiges Übel, das man schnell hinter sich bringen muss, sondern dein schärfstes Werkzeug. Wenn du sie richtig anpackst, zerstören sie kein Vertrauen – sie bauen es erst auf.",
+  "usage": {
+    "in": 151,
+    "out": 384,
+    "thinking": 0
+  },
+  "costUsd": 0.0014121200000000002,
+  "finish": "STOP",
+  "reportedModel": "gemini-3.8-flash",
+  "upstream": null,
+  "latencyMs": 6154,
+  "meta": [],
+  "at": "2026-12-09T23:29:20.353Z"
+}

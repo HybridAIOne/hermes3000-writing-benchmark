@@ -1,0 +1,18 @@
+{
+  "task": "nf-opening",
+  "model": "gpt-6-luna",
+  "run": 1,
+  "text": "Montagmorgen, kurz nach neun. Du stehst mit einer Tasse Kaffee am Schreibtisch von Martin, der seit zwölf Jahren im Betrieb arbeitet. Die Übergabe an den Kunden hätte am Freitag fertig sein sollen. Stattdessen fehlen zwei Zahlen, und der Kunde hat bereits angerufen. „Ich wollte dich sowieso noch ansprechen“, sagt Martin, ohne vom Bildschirm aufzusehen. Du spürst, wie dir der Satz auf der Zunge liegt: Das ist jetzt schon das dritte Mal. Gleichzeitig willst du nicht vorwurfsvoll klingen. Also fragst du nach dem Stand. Martin zählt auf, was dazwischengekommen ist: eine dringende Rückfrage aus dem Vertrieb, ein krankes Kind, eine Datei, die nicht auffindbar war. Du nickst, obwohl du längst merkst, dass ihr aneinander vorbeiredet. Schließlich sagst du: „Wir müssen klären, warum die Übergabe nicht geklappt hat und was wir beim nächsten Mal anders machen.“ Martin schaut auf. Für einen Moment ist es still. Genau in solchen Momenten zeigt sich, ob du ein schwieriges Gespräch führst oder ihm ausweichst. Es geht nicht darum, die richtigen Worte zu finden, mit denen niemand sich unwohl fühlt. Das wirst du nicht schaffen. Es geht darum, die Sache anzusprechen, ohne den Menschen abzuwerten – und zuzuhören, ohne den eigentlichen Punkt aus den Augen zu verlieren. In einem Team, das unter Zeitdruck arbeitet und aufeinander angewiesen ist, lassen sich Spannungen nicht immer verhindern. Aber du kannst verhindern, dass aus einem versäumten Termin ein stiller Vorwurf wird, der wochenlang zwischen euch steht. Dafür brauchst du weder einen besonderen Titel noch eine perfekte Gesprächsformel. Du brauchst Klarheit, Vorbereitung und den Mut, das Gespräch rechtzeitig zu beginnen.",
+  "usage": {
+    "in": 152,
+    "out": 545,
+    "thinking": 162
+  },
+  "costUsd": 0.0002877,
+  "finish": "stop",
+  "reportedModel": "gpt-6-luna",
+  "upstream": null,
+  "latencyMs": 5196,
+  "meta": [],
+  "at": "2026-12-09T23:29:49.357Z"
+}

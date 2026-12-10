@@ -1,0 +1,119 @@
+{
+  "task": "lit-continue",
+  "judge": "opus",
+  "judgeFamily": "anthropic",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "C": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "D": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "E": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "„Nicht nach Zug. Nicht nach einer Nacht unterwegs.“ / „Viel Verkehr?“ – „Hinter Hannover.“ / „Im Zug.“ – widersprüchlich, ob Jonas mit Auto oder Zug kam",
+          "„Der wird nicht besser, wenn du ihn bloß stehen lässt.“ – Sprecherzuordnung nach dem Erzählsatz unklar",
+          "„Auf seiner Wange stand ein einzelner Regentropfen, dicht unter dem Auge.“ – Träne-Andeutung, leicht kitschig",
+          "„Ilse nickte. Von Hannover erzählten alle.“ – Pointe bleibt vage"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 7,
+        "stil": 6,
+        "aufgabe": 6,
+        "fehler": [
+          "„Sie nahm die Leine vom Poller und legte sie ordentlich auf die Klampe.“ – Sie hat gerade festgemacht, die Fähre bleibt unvertäut zurück (Logikbruch); der Fährbetrieb wird kommentarlos verlassen",
+          "„und der kleine Messingschlüssel lag zwischen den Fingern, den sie seit Jahren nicht mehr benutzt hatte“ – verrutschter Relativsatz",
+          "„als hätte sich etwas verändert, das sie beide nicht benennen wollten“ – Floskel, erklärend",
+          "„Er hatte den gleichen schmalen Mund wie Henning, wenn er etwas sagte“ – schiefe Konstruktion",
+          "„dem feuchten Holz der Fender“ / „Das Boot ist keine Fähre, wenn es nicht fährt.“ – sachlich unstimmig, die Fähre ist gerade gefahren"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 8,
+        "stil": 9,
+        "aufgabe": 8,
+        "fehler": [
+          "„Der läuft\", sagte Ilse.“ – durchgehend gerade statt typografischer Schlussanführungszeichen",
+          "„mit dem Licht in der Küche, das sie heute früh hatte brennen lassen … Seit vier Jahren wartete niemand mehr“ – an der Grenze zum Sentimentalen",
+          "Länge mit gut 500 Wörtern über der Vorgabe",
+          "„Am Hitzacker-Ufer würden gleich die Ersten aus dem Bus vom Markt warten.“ – Uferzuordnung wird nicht ganz klar"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 8,
+        "stil": 6,
+        "aufgabe": 7,
+        "fehler": [
+          "„Er sagte es beiläufig, viel zu beiläufig“ – Klischee",
+          "„Wenn man lange genug schwieg, redeten die Leute von selbst.“ – erklärende Sentenz",
+          "„Niemand fuhr nach einem Termin einfach so nach Hitzacker hinunter, mit einem Koffer für zwei Nächte, wenn er nichts wollte.“ – erklärt statt zu zeigen",
+          "„um die Kette vor die Auffahrt zu hängen“ – nimmt das spätere Schließen vorweg und schwächt die Entscheidung",
+          "„seine ruinierten Schuhe“ – übertrieben, da vorher nur ein Sandrand an den Sohlen"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 7,
+        "stil": 5,
+        "aufgabe": 6,
+        "fehler": [
+          "„das Wasser der Elbe zog bereits dunkle Ränder über die Sohlenränder“ – Wortwiederholung, schief",
+          "„die eines Mannes, der gewohnt war, dass Räume leiser wurden, wenn er sie betrat. Nur war die Elbe kein Konferenzraum.“ – Klischee",
+          "„griff sie nach dem Hebel der Winde, um die Fähre für die Nacht zu sichern“ vs. „Sie schob den Hebel nicht nach vorn.“ – widersprüchliche Handlung",
+          "„Aber Jonas kam nicht, um über Schlick zu sprechen.“ / „korrigierte Ilse trocken“ – erklärend",
+          "„„Komm rein“, sagte sie nicht.“ – manierierter Effekt; Länge deutlich über 400 Wörter"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "C",
+      "A",
+      "D",
+      "B",
+      "E"
+    ]
+  },
+  "usage": {
+    "in": 8291,
+    "out": 4337,
+    "thinking": 2769
+  },
+  "costUsd": 0.119904
+}

@@ -1,0 +1,116 @@
+{
+  "task": "lit-dialogue",
+  "judge": "sol",
+  "judgeFamily": "openai",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "B": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6-luna",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 4,
+        "aufgabe": 5,
+        "fehler": [
+          "„Ich dachte nur, es wäre für alle das Beste gewesen. Damals.“ / „Es war nie gegen dich gemeint.“: Der Konflikt wird ausdrücklich verhandelt, statt unausgesprochen zu bleiben. Zusammen mit den Hinweisen auf Projekt, Beförderung und geöffnete Türen wird sein Anlass weitgehend erklärt.",
+          "„Du trinkst immer noch Schwarz. Ohne Zucker.“: „schwarz“ bezeichnet hier die Art, Kaffee zu trinken, und muss kleingeschrieben werden.",
+          "„Manche Dinge ändern sich eben nicht. Andere schon.“: Austauschbare Konfliktfloskel; der Satz behauptet Spannung, ohne die gemeinsame Geschichte individuell erfahrbar zu machen.",
+          "„Dafür ist der Kaffee zu kalt und die Zeit zu schade.“: Auffällig zugespitzte Drehbuchsentenz. Der Sprecher klingt hier eher nach einer vorbereiteten Pointe als nach einem verletzten alten Freund.",
+          "„(lächelt kühl)“, „(leise, schneidend)“, „[Lukas zuckt unmerklich zusammen. Er atmet schwer ein.]“: Die Regieanweisungen markieren die gewünschte Wirkung wiederholt zusätzlich zum bereits eindeutigen Dialog."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [
+          "„Man zieht ja manchmal weg.“ / „Manche.“: Die demonstrative Verkürzung zum doppeldeutigen Stichwort ist etwas schematisch; ähnliche Abwehrbewegungen wiederholen sich im folgenden Gespräch.",
+          "„Die Tür klemmt. Wie früher.“ / „Die hab ich nie richtig hingekriegt.“ / „Nein. Hast du nicht.“: Der Übergang vom konkreten Gegenstand zur Beziehungsaussage ist wirkungsvoll, aber sehr deutlich als Subtextkonstruktion erkennbar.",
+          "„Jonas steht allein unter dem Dach, jetzt ganz.“: Das abschließende Positionssymbol erklärt die vorsichtige Annäherung stärker, als nach Einladung und Fensterplatz noch nötig wäre."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 10,
+        "stil": 6,
+        "aufgabe": 8,
+        "fehler": [
+          "„Ich dachte, wir könnten einfach… mal wieder reden.“ / „Ja. *(Er steht auf.)*“: Der unmittelbare Abbruch nach dem ausgesprochenen Gesprächswunsch erhält keinen hinreichend starken neuen Auslöser. Die Szene wirkt beendet, weil sie enden soll.",
+          "„Fünf Monate und zwei Wochen.“ / „Für Daten. Und für Dinge, die Leute sagen.“: Die demonstrative Genauigkeit und der anschließende Zusatz legen die Kränkung sehr deutlich aus; der Subtext wird beinahe kommentiert.",
+          "„Du hast ja immer viel zu tun.“ / „Es ist gerade einfach viel los. Im Büro. Und so.“: Vertraute Vorwurfs- und Ausweichfloskeln ersetzen individuelle Stimmen.",
+          "„*(räuspert sich)*“, „*(schluckt, lehnt sich zurück)*“, „*(Er legt seine Hände auf den Tisch, dann zieht er sie wieder zurück.)*“: Gehäufte Standardgesten der Verlegenheit; sie bebildern überwiegend, was der Dialog ohnehin erkennen lässt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "„Ohne Zucker.“ / „Inzwischen mit.“ sowie „Du trägst die Uhr wieder.“ / „Sie geht nach.“: Mehrere Gegenstände werden nacheinander zu Beziehungssignalen. In der Häufung wird das handwerkliche Verfahren etwas sichtbar.",
+          "„[Die Kellnerin stellt ein Glas Wasser ab. Beide bedanken sich zu schnell.]“: „zu schnell“ bewertet das Verhalten, statt dessen konkreten Ablauf anzugeben; eine gleichzeitige oder einander unterbrechende Reaktion wäre präziser spielbar.",
+          "„Den Apfelkuchen.“ / „Ist der noch so trocken?“ / „Manchmal.“: Die Antwort ist möglich, wirkt aber vor allem auf den versöhnlichen Schluss mit Sahne hin arrangiert."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 10,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "„[Keiner rührt sich, als die Bedienung die Rechnung bringt.]“: Die unaufgefordert gebrachte Rechnung ist szenisch nicht vorbereitet. Nach dem kurzen Gespräch wirkt sie vor allem wie ein von außen gesetztes Schlusssignal.",
+          "„Hast du noch die Schlüssel?“ / „Welche?“ / „Schon gut.“ / „Ich habe sie nicht weggeworfen.“: Die künstliche Unbestimmtheit erzeugt zunächst ein Rätsel; der anschließende Bescheid zeigt, dass Mara den Bezug offenbar doch kennt. Das kann Abwehr sein, ist hier aber wenig individuell ausgestaltet.",
+          "„Früher warst du immer zu spät.“ / „Früher hast du trotzdem gewartet.“: Die sauber gebaute Replik klingt pointierter und vorbereiteter als ein tastendes erstes Wiedersehen.",
+          "„Ja. Manche Dinge ändern sich nicht.“: Allgemeine Konfliktfloskel ohne eigenen sprachlichen oder biografischen Akzent.",
+          "„Nur schön?“ / „Für den Anfang.“: Die Schlusswendung benennt die vorsichtige Öffnung recht ausdrücklich, statt sie allein durch Verhalten und Gesprächsfortsetzung erfahrbar zu machen."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "D",
+      "B",
+      "E",
+      "C",
+      "A"
+    ]
+  },
+  "usage": {
+    "in": 2769,
+    "out": 1865,
+    "thinking": 512
+  },
+  "costUsd": 0.024188
+}

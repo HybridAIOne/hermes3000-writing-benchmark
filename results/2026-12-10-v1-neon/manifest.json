@@ -1,0 +1,23 @@
+{
+  "benchmark": "hermes3000-writing-benchmark/v1",
+  "fingerprint": "53ef5c6e66221c52",
+  "privateTasks": null,
+  "stage": "prelim",
+  "runs": 1,
+  "passes": 1,
+  "models": [
+    "gpt-6-luna",
+    "gpt-6.1-sol",
+    "claude-opus-5.5",
+    "gemini-3.8-flash-low",
+    "gemini-4-neon"
+  ],
+  "judges": [
+    "opus",
+    "sol",
+    "gemini"
+  ],
+  "started": "2026-12-09T23:27:03.831Z",
+  "node": "v22.22.2",
+  "commit": "a03f8c8"
+}

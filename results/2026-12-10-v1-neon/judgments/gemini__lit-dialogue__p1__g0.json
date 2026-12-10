@@ -1,0 +1,111 @@
+{
+  "task": "lit-dialogue",
+  "judge": "gemini",
+  "judgeFamily": "google",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "B": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "E": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "[Jonas rührt im Kaffee, obwohl er schwarz ist.] – Abgedroschenes Klischee für Nervosität.",
+          "Hast du noch die Schlüssel? – Legt nahe, dass sie zusammengelebt haben, was eher nach Ex-Liebespaar als nach 'alten Freunden' klingt.",
+          "[Die Bedienung stellt zwei Tassen ab.] – Unlogisches Tempo: Der Kaffee wurde vier Zeilen zuvor nur erwähnt, aber gar nicht bei der Bedienung bestellt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 8,
+        "stil": 5,
+        "aufgabe": 5,
+        "fehler": [
+          "Du trinkst immer noch Schwarz. – Rechtschreibfehler: 'schwarz' ist hier ein Adjektiv und muss kleingeschrieben werden ( zudem unidiomatisch ohne 'ihn').",
+          "Ich habe von Martins Beförderung gehört. Du hast das Projekt doch monatelang vorbereitet. – Verfehlt die Aufgabe: Der Konflikt bleibt nicht unausgesprochen, sondern wird direkt ausdiskutiert.",
+          "Es war nie gegen dich gemeint. – Verstoß gegen die Vorgabe: Der Verrat wird offen verhandelt statt im Subtext zu bleiben.",
+          "[Lukas zuckt unmerklich zusammen. Er atmet schwer ein.] – Melodramatisches Klischee."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 9,
+        "stil": 5,
+        "aufgabe": 7,
+        "fehler": [
+          "JONAS: (setzt sich, zieht die Jacke nicht aus) [...] JONAS: Nein, danke. Ich bleibe nicht lange. [...] JONAS: Ja. (Er steht auf.) – Logikbruch in der Handlung: Trotz verabredetem Treffen setzt er sich nur für 30 Sekunden Smalltalk hin und geht sofort wieder.",
+          "Und für Dinge, die Leute sagen. – Zu plumper Holzhammer-Subtext.",
+          "(schluckt, lehnt sich zurück) – Abgegriffenes Regie-Klischee."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 7,
+        "fehler": [
+          "„Soll ich …?“ / „Ich kann selbst fragen.“ / [Er schiebt die Zuckerdose zu ihr.] – Logikbruch: Wenn die Zuckerdose ohnehin auf dem Tisch steht, ergibt der Wortwechsel darüber, ob man jemanden nach Zucker fragen soll, keinen Sinn.",
+          "[Sie reißt ein Zuckertütchen auf, obwohl die Dose offen ist.] – Weiterer Logikbruch bei den Requisiten: Eine offene Zuckerdose enthält losen Zucker oder Würfel; lägen Tütchen darin, müsste die Dose nicht extra als 'offen' markiert werden.",
+          "„Du sitzt noch immer mit dem Rücken zur Wand.“ – Durch den kompletten Verzicht auf Sprechernamen muss der Leser bei 53 kurzen Zeilen mühsam mitzählen, wer gerade spricht."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "**Die Haltestelle** – Unnötige Überschrift.",
+          "*Eine Bushaltestelle. [...] JONAS kommt, bleibt am Rand stehen.* – Es bleibt unklar, ob das Treffen Zufall oder Verabredung ist; für einen Zufall wirkt die sofortige Begrüßung ohne Überraschung etwas steif."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "E",
+      "D",
+      "A",
+      "C",
+      "B"
+    ]
+  },
+  "usage": {
+    "in": 3255,
+    "out": 971,
+    "thinking": 0
+  },
+  "costUsd": 0.01622
+}

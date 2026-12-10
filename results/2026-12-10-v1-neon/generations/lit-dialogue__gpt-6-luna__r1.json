@@ -1,0 +1,18 @@
+{
+  "task": "lit-dialogue",
+  "model": "gpt-6-luna",
+  "run": 1,
+  "text": "[Am Fenster eines Cafés. Mara steht auf, als Jonas hereinkommt.]\n\n**Mara:** Du bist pünktlich.\n\n**Jonas:** Ich dachte, das wäre besser.\n\n**Mara:** Früher warst du immer zu spät.\n\n**Jonas:** Früher hast du trotzdem gewartet.\n\n[Sie lächelt, aber nur kurz.]\n\n**Mara:** Kaffee?\n\n**Jonas:** Schwarz, wenn es den noch gibt.\n\n**Mara:** Sie haben hier vieles geändert.\n\n**Jonas:** Das sehe ich.\n\n[Er legt den Mantel über den Stuhl, behält aber die Hand auf der Lehne.]\n\n**Mara:** Du kannst dich setzen.\n\n**Jonas:** Ja. Natürlich.\n\n[Er setzt sich.]\n\n**Mara:** Ich wusste nicht, ob du kommst.\n\n**Jonas:** Ich auch nicht.\n\n**Mara:** Das klingt anstrengend.\n\n**Jonas:** War es auch.\n\n[Die Bedienung stellt zwei Tassen ab.]\n\n**Mara:** Ich habe deine Mutter neulich gesehen. Sie hat gefragt, ob du noch—\n\n**Jonas:** Sie fragt viel.\n\n**Mara:** Sie macht sich Sorgen.\n\n**Jonas:** Das tut sie immer.\n\n**Mara:** Ja. Manche Dinge ändern sich nicht.\n\n[Jonas rührt im Kaffee, obwohl er schwarz ist.]\n\n**Jonas:** Du wohnst noch in der alten Wohnung?\n\n**Mara:** Ja. Der Wasserhahn in der Küche tropft immer noch.\n\n**Jonas:** Den wollte ich damals reparieren.\n\n**Mara:** Ich weiß.\n\n[Eine Pause. Draußen fährt ein Bus vorbei.]\n\n**Jonas:** Hast du noch die Schlüssel?\n\n**Mara:** Welche?\n\n**Jonas:** Schon gut.\n\n**Mara:** Ich habe sie nicht weggeworfen.\n\n**Jonas:** Das hätte mich überrascht.\n\n**Mara:** Mich auch.\n\n[Er sieht sie an. Sie nimmt einen Schluck.]\n\n**Jonas:** Es ist schön, dich zu sehen.\n\n**Mara:** Ja.\n\n**Jonas:** Nur schön?\n\n**Mara:** Für den Anfang.\n\n[Er nickt. Keiner rührt sich, als die Bedienung die Rechnung bringt.]",
+  "usage": {
+    "in": 64,
+    "out": 626,
+    "thinking": 166
+  },
+  "costUsd": 0.00031939999999999996,
+  "finish": "stop",
+  "reportedModel": "gpt-6-luna",
+  "upstream": null,
+  "latencyMs": 5392,
+  "meta": [],
+  "at": "2026-12-09T23:29:11.650Z"
+}

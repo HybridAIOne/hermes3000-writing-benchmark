@@ -1,0 +1,103 @@
+{
+  "task": "nf-opening",
+  "judge": "gemini",
+  "judgeFamily": "google",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "C": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "D": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 9,
+        "stil": 9,
+        "aufgabe": 9,
+        "fehler": [
+          "„Chef-Sessel“ (unnötige Bindestrichschreibung, besser: Chefsessel)",
+          "„den Einstiegsabsatz“ (Aufgabe verlangte einen Absatz, Text ist in vier Absätze gegliedert)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "„Du nickst, obwohl du längst merkst, dass ihr aneinander vorbeiredet. Schließlich sagst du: ‚Wir müssen klären, warum die Übergabe nicht geklappt hat‘“ (szenischer Bruch: Wenn Martin gerade Gründe aufzählt, redet man nicht aneinander vorbei, und die darauffolgende Ansage wirkt im Dialog unpassend steif)",
+          "„Für einen Moment ist es still. Genau in solchen Momenten zeigt sich, ob du ein schwieriges Gespräch führst oder ihm ausweichst.“ (unlogischer Übergang: Das schwierige Gespräch wurde mit dem Satz davor ja bereits unmissverständlich eröffnet)"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 10,
+        "stil": 10,
+        "aufgabe": 10,
+        "fehler": [],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 8,
+        "fehler": [
+          "„schwierige Gespräche sind [...] dein schärfstes Werkzeug. Wenn du sie richtig anpackst, zerstören sie kein Vertrauen – sie bauen es erst auf.“ (typischer Ratgeber-Pathos/Kalenderspruch-Stil)",
+          "Zwei Absätze statt des geforderten einen Einstiegsabsatzes"
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 9,
+        "fehler": [
+          "„als du zum dritten Mal in dieser Woche [...] Gestern hat er es vergessen, vorgestern fehlte die Hälfte.“ (impliziert zwingend, dass heute mindestens Mittwoch ist, was als unmarkierte Vorannahme im ersten Satz kurz irritiert)",
+          "„Der erste Satz könnte sein: ‚Martin, ich möchte mit dir über die Zahlen für unsere Frühbesprechung sprechen.‘“ (greift als konkreter Gesprächseinstieg dem eigentlichen Kapitelinhalt vor, statt nur den Einstiegsabsatz zu bilden)"
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "C",
+      "A",
+      "E",
+      "D",
+      "B"
+    ]
+  },
+  "usage": {
+    "in": 2853,
+    "out": 731,
+    "thinking": 0
+  },
+  "costUsd": 0.013016
+}

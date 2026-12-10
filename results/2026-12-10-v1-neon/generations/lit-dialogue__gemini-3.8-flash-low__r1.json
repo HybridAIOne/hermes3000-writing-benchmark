@@ -1,0 +1,18 @@
+{
+  "task": "lit-dialogue",
+  "model": "gemini-3.8-flash-low",
+  "run": 1,
+  "text": "[Ein zugiges Straßencafé. Herbst. MARCUS (40) sitzt bereits da. LUKAS (40) kommt zögernd auf den Tisch zu.]\n\nLUKAS\nDu hast draußen gewählt. Trotz des Windes.\n\nMARCUS\n(sieht nicht sofort auf)\nDrinnen war es mir zu voll. Zu viele Ohren. Setz dich.\n\n[Lukas setzt sich, behält die Jacke an. Zieht die Handschuhe nicht aus.]\n\nLUKAS\nDu trinkst immer noch Schwarz. Ohne Zucker.\n\nMARCUS\nManche Dinge ändern sich eben nicht. Andere schon.\n\nLUKAS\n(schluckt)\nIch habe von Martins Beförderung gehört. Du hast das Projekt doch monatelang vorbereitet.\n\nMARCUS\n(lächelt kühl)\nManche Leute wissen einfach besser, wie man sich verkauft. Oder wem man den Vortritt lässt.\n\nLUKAS\nMarcus…\n\nMARCUS\n(hebt die Hand)\nIst schon gut. Er hatte gute Argumente. Jemand hat ihm die richtigen Türen geöffnet.\n\nLUKAS\nIch dachte nur, es wäre für alle das Beste gewesen. Damals.\n\nMARCUS\nDu denkst immer sehr strategisch, Lukas. Das habe ich schon immer an dir geschätzt. Die Weitsicht.\n\n[Lukas sieht auf seine Hände, dreht den Ehering.]\n\nLUKAS\nEs war nie gegen dich gemeint.\n\nMARCUS\nGegen mich? (Er nimmt einen Schluck Kaffee, verzieht keine Miene.) Um mich ging es dabei doch gar nicht. Ich war nur… im Weg.\n\nLUKAS\nDas stimmt nicht. \n\nMARCUS\n(leise, schneidend)\nLukas. Wir kennen uns seit zwanzig Jahren. Du musst mich nicht anlügen. Dafür ist der Kaffee zu kalt und die Zeit zu schade.\n\n[Lukas nickt langsam. Eine lange Pause. Der Lärm der Straße füllt die Stille.]\n\nLUKAS\nUnd wie geht es Elena?\n\nMARCUS\nSie fragt nicht mehr nach dir.\n\n[Lukas zuckt unmerklich zusammen. Er atmet schwer ein.]\n\nLUKAS\nVerstehe.\n\nMARCUS\n(schiebt die Tasse beiseite)\nSchön, dass wir geredet haben. Wie früher.\n\n[Marcus steht auf, lässt einen Zehn-Euro-Schein auf dem Tisch liegen und geht, ohne sich umzudrehen.]",
+  "usage": {
+    "in": 62,
+    "out": 553,
+    "thinking": 0
+  },
+  "costUsd": 0.00192789,
+  "finish": "STOP",
+  "reportedModel": "gemini-3.8-flash",
+  "upstream": null,
+  "latencyMs": 8642,
+  "meta": [],
+  "at": "2026-12-09T23:28:57.830Z"
+}

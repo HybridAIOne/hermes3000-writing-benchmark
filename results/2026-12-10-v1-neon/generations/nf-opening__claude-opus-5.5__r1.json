@@ -1,0 +1,18 @@
+{
+  "task": "nf-opening",
+  "model": "claude-opus-5.5",
+  "run": 1,
+  "text": "Es ist Dienstagmorgen, kurz nach acht. Du sitzt an deinem Schreibtisch, der Kaffee ist noch zu heiß, und in deinem Kalender steht für zehn Uhr ein Termin mit Jens. Nur „Kurzer Austausch“ hast du eingetragen, weil dir nichts Besseres eingefallen ist. In Wahrheit geht es darum, dass Jens seit Wochen seine Prüfberichte zu spät abgibt und die Kollegen in der Montage deshalb jedes Mal warten müssen. Zweimal hast du es schon angedeutet, nebenbei, auf dem Flur. Passiert ist nichts. Jetzt liest du deine Mails, beantwortest eine Anfrage, die auch bis morgen Zeit gehabt hätte, und merkst, wie du innerlich schon nach Gründen suchst, den Termin zu verschieben. Vielleicht ist heute nicht der richtige Tag. Vielleicht hat Jens gerade privat viel um die Ohren. Vielleicht regelt sich das ja doch noch von selbst. Wenn dir diese Gedanken bekannt vorkommen, bist du in guter Gesellschaft. Kaum jemand führt gern Gespräche, bei denen klar ist, dass es unangenehm werden kann. Das liegt nicht daran, dass du zu weich bist oder keinen Mumm hast. Es liegt daran, dass du mit Jens auch morgen noch zusammenarbeiten willst, dass du ihn eigentlich magst und dass du nicht weißt, wie er reagieren wird. Genau darum geht es in diesem Kapitel: wie du solche Gespräche führst, ohne sie wochenlang vor dir herzuschieben, ohne dein Gegenüber vor den Kopf zu stoßen und ohne hinterher das Gefühl zu haben, um den heißen Brei herumgeredet zu haben. Nicht mit Patentrezepten, sondern mit Handgriffen, die du schon um zehn Uhr ausprobieren kannst.",
+  "usage": {
+    "in": 278,
+    "out": 864,
+    "thinking": 133
+  },
+  "costUsd": 0.018392,
+  "finish": "end_turn",
+  "reportedModel": "claude-opus-5-5",
+  "upstream": null,
+  "latencyMs": 9063,
+  "meta": [],
+  "at": "2026-12-09T23:28:42.718Z"
+}

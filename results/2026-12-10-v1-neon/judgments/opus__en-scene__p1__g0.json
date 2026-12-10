@@ -1,0 +1,121 @@
+{
+  "task": "en-scene",
+  "judge": "opus",
+  "judgeFamily": "anthropic",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "B": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "C": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "D": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    },
+    "E": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 8,
+        "stil": 6,
+        "aufgabe": 6,
+        "fehler": [
+          "\"He had blunt, clean fingers resting on his thighs.\" – She stands behind him by the door and he never turns, so she cannot see his hands or face (\"didn't look frantic enough\"). This is a perspective break.",
+          "\"accepting the correction without turning around to look at her\" – repeats the earlier \"He didn't turn around\". The motif is laid on too heavily.",
+          "\"Her voice sounded thin, stripped down by the floor's recirculated air.\" – overwritten, with a constructed causality.",
+          "\"You have thirty minutes until shift change.\" – A shift change around 4:30 a.m. is implausible for a night shift.",
+          "\"the recessed bulbs dialed down to simulate an overcast afternoon\" – a pointed simile that tries too hard."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 8,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "\"ten minutes of unmeasured quiet\" – a precious phrase that tells rather than shows.",
+          "\"the spiral-bound prayer book lay open to a blank page\" – the closing image is very symbolically loaded and close to the obvious.",
+          "\"Do you need anything? I can call the on-call chaplain, or get you a blanket.\" – the dialogue is somewhat expository.",
+          "\"grey stubble\" next to \"4:07 a.m.\" – inconsistent British/American spelling.",
+          "\"the habit of the floor held her\" – a good phrase, but slightly opaque."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 8,
+        "stil": 5,
+        "aufgabe": 6,
+        "fehler": [
+          "\"The answer was plain. He didn't smile.\" – flat and telling.",
+          "\"The chapel's candle was electric, a small orange bulb behind glass. It blinked once, then steadied.\" – a worn mood signal, close to cliché.",
+          "\"though Lena was sure she'd left them off\" – unclear logic: when was she in there before?",
+          "About 300 words, clearly over the target length, with many fragmented sentences that add no tension.",
+          "\"In the window, the parking garage lights made six white squares in the dark.\" – a weak, arbitrary closing image."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 9,
+        "stil": 8,
+        "aufgabe": 7,
+        "fehler": [
+          "\"You took my wife's blood pressure in March. You warmed the cuff under your arm first.\" – explains in the middle of the scene how he knows her name. This partly undercuts the brief's openness, even though the ending stays an image.",
+          "\"March was a hallway with no end.\" – a slightly purple metaphor.",
+          "\"kept reading her name aloud like an accusation\" – the simile is somewhat contrived.",
+          "About 300 words, over the target length.",
+          "\"palm open, an inch above the fruit\" – a strong image, but it borders on the sentimental."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 9,
+        "stil": 7,
+        "aufgabe": 8,
+        "fehler": [
+          "\"because the staff room microwave was being cleaned\" – a laborious motivation that slows the opening.",
+          "\"a fault reported often enough that the handwritten notice had been laminated\" – a nice detail, but a digression.",
+          "\"There was a small split beside her thumbnail. She had covered it before her shift, but the dressing had come away.\" – the function stays unclear and the passage feels padded.",
+          "\"the low percussion of a trolley\" – a slightly mannered choice of words.",
+          "About 280 words, somewhat over the target length."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "D",
+      "E",
+      "B",
+      "A",
+      "C"
+    ]
+  },
+  "usage": {
+    "in": 3730,
+    "out": 2223,
+    "thinking": 971
+  },
+  "costUsd": 0.05938
+}

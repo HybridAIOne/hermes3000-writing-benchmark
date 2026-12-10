@@ -56,6 +56,15 @@ models:
     params: { generationConfig: { thinkingConfig: { thinkingLevel: low } } }
     price: { in: 0.68, out: 3.41 }
     hermes3000: free-tier Gemini
+  # Added 2026-12-10 (Gemini 4 family, released 18.11.2026). thinking low = how Hermes runs it.
+  # Official list price aistudio.google.com/docs/pricing, read 2026-12-09.
+  - key: gemini-4-neon
+    label: Gemini 4 Neon (thinking low)
+    family: google
+    provider: google
+    model: gemini-4-neon
+    params: { generationConfig: { thinkingConfig: { thinkingLevel: low } } }
+    price: { in: 3.00, out: 15.00 }
   - key: gemini-4-argon
     label: Gemini 4 Argon
     family: google

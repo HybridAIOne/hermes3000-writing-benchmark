@@ -1,0 +1,18 @@
+{
+  "task": "en-scene",
+  "model": "claude-opus-5.5",
+  "run": 1,
+  "text": "The chapel was the only room on the fourth floor where the lights dimmed on their own. Ines went there at four to eat a clementine and not be needed.\n\nA man sat in the second row, coat folded across his knees as if he expected to be called away. Polished shoes, mismatched laces, one brown, one black.\n\n\"Sorry,\" she said. \"I'll go.\"\n\n\"Stay, Ines. There's room.\"\n\nHer badge was flipped backward on its lanyard. She'd turned it after the man in bed twelve kept reading her name aloud like an accusation. She checked it now. Still backward.\n\n\"Do I know you?\"\n\n\"You took my wife's blood pressure in March. You warmed the cuff under your arm first.\" He said it the way people report weather. \"She noticed. She noticed everything.\"\n\nInes didn't remember March. March was a hallway with no end. She sat one row behind him and peeled the clementine in a single strip, which she did when she needed something to go right.\n\n\"Is she here now?\"\n\nHe considered the question longer than it deserved. \"No.\"\n\nThey sat. The ventilation ticked. Somewhere below, a cart rolled over the seam in the floor by the elevators, the same seam it always caught on, the same small jolt.\n\nWhen her pager went, she stood. He didn't turn around. She left half the clementine on the pew beside him, segments fanned across the peel, and from the doorway she watched his hand move toward it, stop, and hover there, palm open, an inch above the fruit.",
+  "usage": {
+    "in": 91,
+    "out": 1134,
+    "thinking": 664
+  },
+  "costUsd": 0.023044,
+  "finish": "end_turn",
+  "reportedModel": "claude-opus-5-5",
+  "upstream": null,
+  "latencyMs": 12364,
+  "meta": [],
+  "at": "2026-12-09T23:28:08.793Z"
+}

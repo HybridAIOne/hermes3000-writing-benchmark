@@ -1,0 +1,20 @@
+{
+  "task": "lit-dialogue",
+  "model": "gpt-6.1-sol",
+  "run": 1,
+  "text": "[Ein Café. Jan steht auf. Mira bleibt am Tisch stehen.]\n\n„Du sitzt noch immer mit dem Rücken zur Wand.“\n\n„Von hier sieht man die Tür.“\n\n„Ja. Das weiß ich.“\n\n„Setzt du dich?“\n\n„Nur kurz.“\n\n[Er zieht den gegenüberliegenden Stuhl zurück. Sie nimmt den daneben.]\n\n„Ich habe dir einen Kaffee bestellt.“\n\n„Das sehe ich.“\n\n„Ohne Zucker.“\n\n„Inzwischen mit.“\n\n„Soll ich …?“\n\n„Ich kann selbst fragen.“\n\n[Er schiebt die Zuckerdose zu ihr.]\n\n„Danke.“\n\n„Bitte.“\n\n„Die haben neue Tassen.“\n\n„Seit letztem Winter.“\n\n„Dann bin ich länger nicht hier gewesen, als ich dachte.“\n\n„Ich war auch nicht oft da.“\n\n[Sie reißt ein Zuckertütchen auf, obwohl die Dose offen ist.]\n\n„Dein Ärmel ist nass.“\n\n„Es regnet.“\n\n„Du hattest früher immer diesen Schirm.“\n\n„Den habe ich noch.“\n\n„Heute nicht dabei?“\n\n„Ich dachte, ich schaffe es so.“\n\n[Er faltet seine Serviette.]\n\n„Wie geht es deiner Mutter?“\n\n„Sie fragt nach dir.“\n\n„Was sagst du dann?“\n\n„Dass ich es nicht weiß.“\n\n„Ach so.“\n\n„Was soll ich sonst sagen?“\n\n[Die Kellnerin stellt ein Glas Wasser ab. Beide bedanken sich zu schnell.]\n\n„Du trägst die Uhr wieder.“\n\n„Sie geht nach.“\n\n„Hat sie immer.“\n\n„Ich dachte, diesmal kriege ich sie hin.“\n\n„Du musst nicht alles behalten.“\n\n„Nein.“\n\n[Sie rührt, ohne zu trinken.]\n\n„Ich habe um halb vier einen Termin.“\n\n„Es ist erst drei.“\n\n„Ich weiß.“\n\n„Ich wollte dich nicht aufhalten.“\n\n„Du hast mir doch geschrieben.“\n\n„Ja.“\n\n„Also.“\n\n[Er legt die Serviette neben die Tasse.]\n\n„Möchtest du etwas essen?“\n\n„Was gibt es denn noch?“\n\n„Den Apfelkuchen.“\n\n„Ist der noch so trocken?“\n\n„Manchmal.“\n\n[Sie zieht den Mantel aus.]\n\n„Dann vielleicht mit Sahne.“",
+  "usage": {
+    "in": 64,
+    "out": 584,
+    "thinking": 141
+  },
+  "costUsd": 0.005968,
+  "finish": "stop",
+  "reportedModel": "gpt-6.1-sol",
+  "upstream": null,
+  "latencyMs": 22651,
+  "meta": [
+    "signoff"
+  ],
+  "at": "2026-12-09T23:29:34.302Z"
+}

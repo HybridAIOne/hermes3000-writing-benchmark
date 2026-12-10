@@ -1,0 +1,114 @@
+{
+  "task": "lit-scene",
+  "judge": "sol",
+  "judgeFamily": "openai",
+  "pass": 1,
+  "group": 0,
+  "labels": {
+    "A": {
+      "model": "gemini-4-neon",
+      "run": 1
+    },
+    "B": {
+      "model": "gpt-6.1-sol",
+      "run": 1
+    },
+    "C": {
+      "model": "gemini-3.8-flash-low",
+      "run": 1
+    },
+    "D": {
+      "model": "gpt-6-luna",
+      "run": 1
+    },
+    "E": {
+      "model": "claude-opus-5.5",
+      "run": 1
+    }
+  },
+  "verdict": {
+    "texts": [
+      {
+        "label": "A",
+        "sprache": 10,
+        "stil": 8,
+        "aufgabe": 10,
+        "fehler": [
+          "„Die Stille hier war nicht friedlich, sie war dicht und aufmerksam, als wartete das Haus darauf“: Die ausführliche Personifikation erklärt die unheimliche Atmosphäre, statt sie allein aus den Wahrnehmungen entstehen zu lassen.",
+          "„Es war der Geruch von Stillstand.“: Abstrakte Zusammenfassung unmittelbar nach einer anschaulichen Geruchsbeschreibung; der zusätzliche Deutungssatz schwächt deren Wirkung.",
+          "„blasse Schatten einer Ordnung“: Konventionelle Metaphorik, die den präzisen Befund der helleren Tapetenrechtecke ins Allgemeine zurücknimmt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "B",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 10,
+        "fehler": [
+          "„genauer als manches, was sie in den zwanzig Jahren gelernt hatte“: Der pauschale Vergleich deutet biografische Tiefe an, bleibt aber unbestimmt und etwas sentenzenhaft.",
+          "„Sie vermied es, den Mantel zu berühren.“: Benennt die Vermeidung ausdrücklich; eine konkrete abgebrochene Bewegung könnte die Spannung zwischen Vertrautheit und Abwehr genauer zeigen."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "C",
+        "sprache": 10,
+        "stil": 6,
+        "aufgabe": 8,
+        "fehler": [
+          "„Nach kaltem Linoleum“ / „Ihre Stiefel hinterließen dunkle Ovale auf den Dielen“: Im selben Flur werden ohne räumliche Unterscheidung zwei verschiedene Bodenbeläge nahegelegt. Das erzeugt einen vermeidbaren Anschlussfehler.",
+          "„der seit zwei Jahrzehnten keine menschliche Wärme mehr aufgenommen hatte“: Die zwanzig Jahre werden dem Leerstand zugeschrieben, nicht eindeutig Marias Abwesenheit. Die verlangte Rückkehrkonstellation bleibt dadurch unscharf.",
+          "„roch nicht nach Tod, sondern nach Abwesenheit“: Eine demonstrativ literarische Abstraktion ersetzt zunächst die konkrete Wahrnehmung und deutet das Gefühl bereits aus.",
+          "„Das Haus schwieg sie an; es war ein geduldiges, fast unhöfliches Schweigen.“ / „Hier war die Stille noch dichter.“: Wiederholte Personifikation und Steigerung desselben Stillemotivs, ohne entsprechenden Wahrnehmungsgewinn.",
+          "„von etwas Spitzem gespalten worden“ / „ein fast drei Zentimeter langer, präziser Schnitt“: Die Beschädigung wird zugleich als Spaltung und als Schnitt beschrieben. Gerade die demonstrative Genauigkeit verlangt hier eine konsistentere Vorstellung."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "D",
+        "sprache": 10,
+        "stil": 7,
+        "aufgabe": 9,
+        "fehler": [
+          "„Die Schale war leer. Auf ihrem Boden lag ein einzelner, schwarzer Knopf.“: Wörtlicher Widerspruch. Gemeint ist offenbar, dass kein Kleingeld mehr darin liegt; das müsste entsprechend formuliert werden.",
+          "„Auch nicht von den letzten Monaten, jedenfalls nicht in einer Weise, die Ruth hätte fragen lassen.“: Umständliche und unpräzise Erklärung der unterbliebenen Nachfrage; die Beziehungsspannung wird behauptet, statt konkret erfahrbar zu werden.",
+          "„Draußen schlug irgendwo eine Autotür zu. Im Haus antwortete nichts.“: Konventionelle Belebung des Hauses; die ausbleibende Antwort erzeugt hier eher eine literarische Geste als zusätzliche Spannung.",
+          "„bis der metallische Geschmack aus der Luft verschwand“: Die synästhetische Formulierung überzieht den ansonsten nüchternen Wahrnehmungsmodus. Ohne Trinken oder eine deutlich entwickelte Geruchswahrnehmung wirkt der Geschmack in der Luft aufgesetzt."
+        ],
+        "unsupported": [],
+        "violations": []
+      },
+      {
+        "label": "E",
+        "sprache": 10,
+        "stil": 9,
+        "aufgabe": 8,
+        "fehler": [
+          "„der Rahmen schabte über die Schwelle“: Bewegungslogischer Fehler. Beim Öffnen bewegt sich das Türblatt, nicht der fest eingebaute Rahmen.",
+          "„Sie zählte sie von unten, ohne es zu wollen, und hörte bei ihrem siebzehnten Jahr auf“: Die Kindheitsgeschichte wird erkennbar, eine Rückkehr nach genau zwanzig Jahren jedoch nirgends verankert.",
+          "„sie hatte den Strom selbst abgemeldet“ / „Der Kalender der Sparkassenfiliale, aufgeschlagen im November“: Diese Hinweise legen einen Todesfall nahe, stellen den Tod der Mutter aber nicht hinreichend klar. Ein zentraler Bestandteil der Aufgabe bleibt lediglich erschließbar.",
+          "„wie man durch ein Museum geht, in dem man nichts kaufen will“: Der Kaufgedanke trägt den Vergleich nicht selbstverständlich. Das Bild lenkt kurz von der präziser erzählten Fremdheit des Elternhauses ab."
+        ],
+        "unsupported": [],
+        "violations": []
+      }
+    ],
+    "ranking": [
+      "B",
+      "E",
+      "A",
+      "D",
+      "C"
+    ]
+  },
+  "usage": {
+    "in": 2821,
+    "out": 2247,
+    "thinking": 1023
+  },
+  "costUsd": 0.028112
+}

@@ -1,0 +1,863 @@
+{
+  "runId": "2026-12-10-v1-neon",
+  "manifest": {
+    "benchmark": "hermes3000-writing-benchmark/v1",
+    "fingerprint": "53ef5c6e66221c52",
+    "privateTasks": null,
+    "stage": "prelim",
+    "runs": 1,
+    "passes": 1,
+    "models": [
+      "gpt-6-luna",
+      "gpt-6.1-sol",
+      "claude-opus-5.5",
+      "gemini-3.8-flash-low",
+      "gemini-4-neon"
+    ],
+    "judges": [
+      "opus",
+      "sol",
+      "gemini"
+    ],
+    "started": "2026-12-09T23:27:03.831Z",
+    "node": "v22.22.2",
+    "commit": "a03f8c8"
+  },
+  "tracks": {
+    "literary": {
+      "all": {
+        "gpt-6-luna": {
+          "rating": 839,
+          "lo": 740,
+          "hi": 956
+        },
+        "gpt-6.1-sol": {
+          "rating": 1226,
+          "lo": 1078,
+          "hi": 1461
+        },
+        "claude-opus-5.5": {
+          "rating": 1264,
+          "lo": 1173,
+          "hi": 1445
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 754,
+          "lo": 272,
+          "hi": 912
+        },
+        "gemini-4-neon": {
+          "rating": 917,
+          "lo": 840,
+          "hi": 1000
+        }
+      },
+      "noOwnFamily": {
+        "gpt-6-luna": {
+          "rating": 958,
+          "lo": 709,
+          "hi": 1141
+        },
+        "gpt-6.1-sol": {
+          "rating": 1276,
+          "lo": 1155,
+          "hi": 1462
+        },
+        "claude-opus-5.5": {
+          "rating": 1361,
+          "lo": 1180,
+          "hi": 1662
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 409,
+          "lo": 281,
+          "hi": 521
+        },
+        "gemini-4-neon": {
+          "rating": 996,
+          "lo": 809,
+          "hi": 1182
+        }
+      },
+      "rubric": {
+        "sprache": {
+          "gpt-6.1-sol": 9.416666666666666,
+          "gemini-3.8-flash-low": 8.25,
+          "gemini-4-neon": 8.666666666666666,
+          "claude-opus-5.5": 9.166666666666666,
+          "gpt-6-luna": 8.416666666666666
+        },
+        "stil": {
+          "gpt-6.1-sol": 8.333333333333334,
+          "gemini-3.8-flash-low": 5.333333333333333,
+          "gemini-4-neon": 6.333333333333333,
+          "claude-opus-5.5": 8.666666666666666,
+          "gpt-6-luna": 6.333333333333333
+        },
+        "aufgabe": {
+          "gpt-6.1-sol": 8.083333333333334,
+          "gemini-3.8-flash-low": 6.25,
+          "gemini-4-neon": 8.083333333333334,
+          "claude-opus-5.5": 8.083333333333334,
+          "gpt-6-luna": 7.083333333333333
+        }
+      }
+    },
+    "nonfiction": {
+      "all": {
+        "gpt-6-luna": {
+          "rating": 975,
+          "lo": 812,
+          "hi": 1166
+        },
+        "gpt-6.1-sol": {
+          "rating": 1266,
+          "lo": 1149,
+          "hi": 1574
+        },
+        "claude-opus-5.5": {
+          "rating": 1155,
+          "lo": 1083,
+          "hi": 1295
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 608,
+          "lo": 298,
+          "hi": 708
+        },
+        "gemini-4-neon": {
+          "rating": 996,
+          "lo": 821,
+          "hi": 1154
+        }
+      },
+      "noOwnFamily": {
+        "gpt-6-luna": {
+          "rating": 1005,
+          "lo": 841,
+          "hi": 1108
+        },
+        "gpt-6.1-sol": {
+          "rating": 1419,
+          "lo": 1233,
+          "hi": 1630
+        },
+        "claude-opus-5.5": {
+          "rating": 1491,
+          "lo": 1278,
+          "hi": 1697
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 317,
+          "lo": 221,
+          "hi": 525
+        },
+        "gemini-4-neon": {
+          "rating": 768,
+          "lo": 691,
+          "hi": 939
+        }
+      },
+      "rubric": {
+        "sprache": {
+          "gemini-4-neon": 9.222222222222221,
+          "claude-opus-5.5": 9.333333333333334,
+          "gemini-3.8-flash-low": 8.555555555555555,
+          "gpt-6-luna": 8.666666666666666,
+          "gpt-6.1-sol": 9.555555555555555
+        },
+        "stil": {
+          "gemini-4-neon": 7.666666666666667,
+          "claude-opus-5.5": 8.666666666666666,
+          "gemini-3.8-flash-low": 6.333333333333333,
+          "gpt-6-luna": 7.333333333333333,
+          "gpt-6.1-sol": 8.666666666666666
+        },
+        "aufgabe": {
+          "gemini-4-neon": 8.11111111111111,
+          "claude-opus-5.5": 8.444444444444445,
+          "gemini-3.8-flash-low": 7,
+          "gpt-6-luna": 8.333333333333334,
+          "gpt-6.1-sol": 9.333333333333334
+        }
+      }
+    },
+    "english": {
+      "all": {
+        "gpt-6-luna": {
+          "rating": 802,
+          "lo": 391,
+          "hi": 931
+        },
+        "gpt-6.1-sol": {
+          "rating": 1354,
+          "lo": 1267,
+          "hi": 1606
+        },
+        "claude-opus-5.5": {
+          "rating": 1198,
+          "lo": 1001,
+          "hi": 1606
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 646,
+          "lo": 391,
+          "hi": 735
+        },
+        "gemini-4-neon": {
+          "rating": 1000,
+          "lo": 848,
+          "hi": 1267
+        }
+      },
+      "noOwnFamily": {
+        "gpt-6-luna": {
+          "rating": 613,
+          "lo": 509,
+          "hi": 864
+        },
+        "gpt-6.1-sol": {
+          "rating": 1387,
+          "lo": 1254,
+          "hi": 1491
+        },
+        "claude-opus-5.5": {
+          "rating": 1172,
+          "lo": 1000,
+          "hi": 1341
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 793,
+          "lo": 649,
+          "hi": 1000
+        },
+        "gemini-4-neon": {
+          "rating": 1036,
+          "lo": 948,
+          "hi": 1144
+        }
+      }
+    }
+  },
+  "perJudge": {
+    "literary": {
+      "opus": {
+        "gpt-6-luna": {
+          "rating": 968,
+          "lo": 704,
+          "hi": 1167
+        },
+        "gpt-6.1-sol": {
+          "rating": 1243,
+          "lo": 1108,
+          "hi": 1410
+        },
+        "claude-opus-5.5": {
+          "rating": 1444,
+          "lo": 1345,
+          "hi": 1674
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 433,
+          "lo": 318,
+          "hi": 433
+        },
+        "gemini-4-neon": {
+          "rating": 912,
+          "lo": 762,
+          "hi": 1003
+        }
+      },
+      "sol": {
+        "gpt-6-luna": {
+          "rating": 821,
+          "lo": 704,
+          "hi": 927
+        },
+        "gpt-6.1-sol": {
+          "rating": 1610,
+          "lo": 1572,
+          "hi": 1674
+        },
+        "claude-opus-5.5": {
+          "rating": 1179,
+          "lo": 1079,
+          "hi": 1300
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 390,
+          "lo": 318,
+          "hi": 423
+        },
+        "gemini-4-neon": {
+          "rating": 1000,
+          "lo": 798,
+          "hi": 1209
+        }
+      },
+      "gemini": {
+        "gpt-6-luna": {
+          "rating": 723,
+          "lo": 363,
+          "hi": 875
+        },
+        "gpt-6.1-sol": {
+          "rating": 1085,
+          "lo": 798,
+          "hi": 1370
+        },
+        "claude-opus-5.5": {
+          "rating": 1277,
+          "lo": 1086,
+          "hi": 1641
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 1043,
+          "lo": 751,
+          "hi": 1276
+        },
+        "gemini-4-neon": {
+          "rating": 873,
+          "lo": 775,
+          "hi": 945
+        }
+      }
+    },
+    "nonfiction": {
+      "opus": {
+        "gpt-6-luna": {
+          "rating": 1021,
+          "lo": 1001,
+          "hi": 1021
+        },
+        "gpt-6.1-sol": {
+          "rating": 1453,
+          "lo": 1361,
+          "hi": 1606
+        },
+        "claude-opus-5.5": {
+          "rating": 1361,
+          "lo": 1267,
+          "hi": 1453
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 410,
+          "lo": 391,
+          "hi": 410
+        },
+        "gemini-4-neon": {
+          "rating": 755,
+          "lo": 735,
+          "hi": 755
+        }
+      },
+      "sol": {
+        "gpt-6-luna": {
+          "rating": 1266,
+          "lo": 1267,
+          "hi": 1267
+        },
+        "gpt-6.1-sol": {
+          "rating": 1611,
+          "lo": 1606,
+          "hi": 1606
+        },
+        "claude-opus-5.5": {
+          "rating": 1000,
+          "lo": 1001,
+          "hi": 1001
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 389,
+          "lo": 391,
+          "hi": 391
+        },
+        "gemini-4-neon": {
+          "rating": 734,
+          "lo": 735,
+          "hi": 735
+        }
+      },
+      "gemini": {
+        "gpt-6-luna": {
+          "rating": 604,
+          "lo": 391,
+          "hi": 701
+        },
+        "gpt-6.1-sol": {
+          "rating": 1085,
+          "lo": 1001,
+          "hi": 1154
+        },
+        "claude-opus-5.5": {
+          "rating": 1228,
+          "lo": 1065,
+          "hi": 1606
+        },
+        "gemini-3.8-flash-low": {
+          "rating": 695,
+          "lo": 580,
+          "hi": 755
+        },
+        "gemini-4-neon": {
+          "rating": 1388,
+          "lo": 1267,
+          "hi": 1606
+        }
+      }
+    }
+  },
+  "editing": {
+    "gpt-6-luna": {
+      "feedback": {
+        "score": 0.3333333333333333,
+        "found": 2,
+        "of": 6,
+        "falseAlarms": 0
+      },
+      "proofread": {
+        "score": 0.9990458015267176,
+        "recall": 1,
+        "protect": 1,
+        "missed": []
+      },
+      "tighten": {
+        "score": 1,
+        "coverage": 1,
+        "words": 133,
+        "invented": []
+      },
+      "score": 0.777459711620017
+    },
+    "gpt-6.1-sol": {
+      "feedback": {
+        "score": 0.5,
+        "found": 3,
+        "of": 6,
+        "falseAlarms": 0
+      },
+      "proofread": {
+        "score": 0.9480916030534351,
+        "recall": 0.95,
+        "protect": 0.9,
+        "missed": [
+          "zeitenfolge"
+        ]
+      },
+      "tighten": {
+        "score": 1,
+        "coverage": 1,
+        "words": 131,
+        "invented": []
+      },
+      "score": 0.816030534351145
+    },
+    "claude-opus-5.5": {
+      "feedback": {
+        "score": 0.5166666666666666,
+        "found": 4,
+        "of": 6,
+        "falseAlarms": 3
+      },
+      "proofread": {
+        "score": 0.9740458015267175,
+        "recall": 1,
+        "protect": 0.9,
+        "missed": []
+      },
+      "tighten": {
+        "score": 1,
+        "coverage": 1,
+        "words": 139,
+        "invented": []
+      },
+      "score": 0.8302374893977946
+    },
+    "gemini-3.8-flash-low": {
+      "feedback": {
+        "score": 0.5666666666666667,
+        "found": 4,
+        "of": 6,
+        "falseAlarms": 2
+      },
+      "proofread": {
+        "score": 1,
+        "recall": 1,
+        "protect": 1,
+        "missed": []
+      },
+      "tighten": {
+        "score": 1,
+        "coverage": 1,
+        "words": 123,
+        "invented": []
+      },
+      "score": 0.8555555555555555
+    },
+    "gemini-4-neon": {
+      "feedback": {
+        "score": 0.5666666666666667,
+        "found": 4,
+        "of": 6,
+        "falseAlarms": 2
+      },
+      "proofread": {
+        "score": 0.9740458015267175,
+        "recall": 1,
+        "protect": 0.9,
+        "missed": []
+      },
+      "tighten": {
+        "score": 1,
+        "coverage": 1,
+        "words": 139,
+        "invented": []
+      },
+      "score": 0.8469041560644613
+    }
+  },
+  "nonfiction": {
+    "gpt-6-luna": {
+      "factCoverage": 1,
+      "unsupportedMedian": 1,
+      "chapterViolations": 0
+    },
+    "gpt-6.1-sol": {
+      "factCoverage": 1,
+      "unsupportedMedian": 0,
+      "chapterViolations": 0
+    },
+    "claude-opus-5.5": {
+      "factCoverage": 1,
+      "unsupportedMedian": 2,
+      "chapterViolations": 0
+    },
+    "gemini-3.8-flash-low": {
+      "factCoverage": 1,
+      "unsupportedMedian": 3,
+      "chapterViolations": 0
+    },
+    "gemini-4-neon": {
+      "factCoverage": 1,
+      "unsupportedMedian": 3,
+      "chapterViolations": 0
+    }
+  },
+  "context": {
+    "gpt-6-luna": {
+      "score": 1,
+      "texts": 3,
+      "byDim": {},
+      "centsPerChapter": 0.18689999999999998
+    },
+    "gpt-6.1-sol": {
+      "score": 1,
+      "texts": 3,
+      "byDim": {},
+      "centsPerChapter": 3.0400000000000005
+    },
+    "claude-opus-5.5": {
+      "score": 1,
+      "texts": 3,
+      "byDim": {},
+      "centsPerChapter": 13.288666666666666
+    },
+    "gemini-3.8-flash-low": {
+      "score": 1,
+      "texts": 3,
+      "byDim": {},
+      "centsPerChapter": 1.1185196666666668
+    },
+    "gemini-4-neon": {
+      "score": 1,
+      "texts": 3,
+      "byDim": {},
+      "centsPerChapter": 6.3388
+    }
+  },
+  "cost": {
+    "gpt-6-luna": {
+      "texts": 14,
+      "expected": 14,
+      "centsPerPage": 0.051942716049382706,
+      "medianSeconds": 6.98,
+      "failed": 0,
+      "truncated": 0,
+      "metaText": 1,
+      "totalUsd": 0.010518399999999997
+    },
+    "gpt-6.1-sol": {
+      "texts": 14,
+      "expected": 14,
+      "centsPerPage": 0.8477713712709951,
+      "medianSeconds": 26.7575,
+      "failed": 0,
+      "truncated": 0,
+      "metaText": 2,
+      "totalUsd": 0.16908799999999996
+    },
+    "claude-opus-5.5": {
+      "texts": 14,
+      "expected": 14,
+      "centsPerPage": 3.809261628204471,
+      "medianSeconds": 18.834,
+      "failed": 0,
+      "truncated": 0,
+      "metaText": 5,
+      "totalUsd": 0.8271599999999998
+    },
+    "gemini-3.8-flash-low": {
+      "texts": 14,
+      "expected": 14,
+      "centsPerPage": 0.2563722711533546,
+      "medianSeconds": 8.472,
+      "failed": 0,
+      "truncated": 0,
+      "metaText": 2,
+      "totalUsd": 0.061288640000000005
+    },
+    "gemini-4-neon": {
+      "texts": 14,
+      "expected": 14,
+      "centsPerPage": 2.6069724099236455,
+      "medianSeconds": 19.192,
+      "failed": 0,
+      "truncated": 0,
+      "metaText": 1,
+      "totalUsd": 0.593709
+    }
+  },
+  "judgeCostUsd": 1.6617580000000007,
+  "failures": [],
+  "missing": [],
+  "human": null,
+  "stats": {
+    "volume": {
+      "models": 5,
+      "texts": 70,
+      "words": 31151,
+      "groupVerdicts": 24,
+      "pairwiseComparisons": 240,
+      "checklistChecks": 60,
+      "quotedErrors": 426
+    },
+    "quotedErrorsPerText": {
+      "gemini-4-neon": 3.6666666666666665,
+      "gpt-6.1-sol": 2.5416666666666665,
+      "gpt-6-luna": 3.875,
+      "gemini-3.8-flash-low": 4.416666666666667,
+      "claude-opus-5.5": 3.25
+    },
+    "tracks": {
+      "literary": {
+        "winProbability": {
+          "claude-opus-5.5": {
+            "claude-opus-5.5": 0.5,
+            "gpt-6.1-sol": 0.554469374021676,
+            "gemini-4-neon": 0.8805335622474012,
+            "gpt-6-luna": 0.9203048806723595,
+            "gemini-3.8-flash-low": 0.9495878577870241
+          },
+          "gpt-6.1-sol": {
+            "claude-opus-5.5": 0.44553062597832394,
+            "gpt-6.1-sol": 0.5,
+            "gemini-4-neon": 0.8555420748926974,
+            "gpt-6-luna": 0.9027140342685218,
+            "gemini-3.8-flash-low": 0.9380252840746419
+          },
+          "gemini-4-neon": {
+            "claude-opus-5.5": 0.11946643775259876,
+            "gpt-6.1-sol": 0.14445792510730254,
+            "gemini-4-neon": 0.5,
+            "gpt-6-luna": 0.610402422094689,
+            "gemini-3.8-flash-low": 0.718756829898782
+          },
+          "gpt-6-luna": {
+            "claude-opus-5.5": 0.07969511932764055,
+            "gpt-6.1-sol": 0.09728596573147821,
+            "gemini-4-neon": 0.389597577905311,
+            "gpt-6-luna": 0.5,
+            "gemini-3.8-flash-low": 0.6199413590445233
+          },
+          "gemini-3.8-flash-low": {
+            "claude-opus-5.5": 0.050412142212975915,
+            "gpt-6.1-sol": 0.06197471592535801,
+            "gemini-4-neon": 0.2812431701012181,
+            "gpt-6-luna": 0.3800586409554767,
+            "gemini-3.8-flash-low": 0.5
+          }
+        },
+        "ordered": [
+          "claude-opus-5.5",
+          "gpt-6.1-sol",
+          "gemini-4-neon",
+          "gpt-6-luna",
+          "gemini-3.8-flash-low"
+        ],
+        "agreement": [
+          {
+            "judges": [
+              "opus",
+              "sol"
+            ],
+            "same": 8,
+            "of": 10
+          },
+          {
+            "judges": [
+              "opus",
+              "gemini"
+            ],
+            "same": 7,
+            "of": 10
+          },
+          {
+            "judges": [
+              "sol",
+              "gemini"
+            ],
+            "same": 7,
+            "of": 10
+          }
+        ],
+        "selfPreference": [
+          {
+            "judge": "opus",
+            "model": "claude-opus-5.5",
+            "ownRank": 1,
+            "othersRank": 1.5
+          },
+          {
+            "judge": "sol",
+            "model": "gpt-6-luna",
+            "ownRank": 4,
+            "othersRank": 4
+          },
+          {
+            "judge": "sol",
+            "model": "gpt-6.1-sol",
+            "ownRank": 1,
+            "othersRank": 2
+          },
+          {
+            "judge": "gemini",
+            "model": "gemini-3.8-flash-low",
+            "ownRank": 3,
+            "othersRank": 5
+          },
+          {
+            "judge": "gemini",
+            "model": "gemini-4-neon",
+            "ownRank": 4,
+            "othersRank": 3.5
+          }
+        ]
+      },
+      "nonfiction": {
+        "winProbability": {
+          "gpt-6.1-sol": {
+            "gpt-6.1-sol": 0.5,
+            "claude-opus-5.5": 0.654519994382466,
+            "gemini-4-neon": 0.8255259873611817,
+            "gpt-6-luna": 0.8422586724704255,
+            "gemini-3.8-flash-low": 0.9778550610240092
+          },
+          "claude-opus-5.5": {
+            "gpt-6.1-sol": 0.34548000561753406,
+            "claude-opus-5.5": 0.5,
+            "gemini-4-neon": 0.7140789025853502,
+            "gpt-6-luna": 0.7381090325404187,
+            "gemini-3.8-flash-low": 0.9588608252365122
+          },
+          "gemini-4-neon": {
+            "gpt-6.1-sol": 0.17447401263881834,
+            "claude-opus-5.5": 0.2859210974146497,
+            "gemini-4-neon": 0.5,
+            "gpt-6-luna": 0.5301846800039021,
+            "gemini-3.8-flash-low": 0.9032184042951807
+          },
+          "gpt-6-luna": {
+            "gpt-6.1-sol": 0.15774132752957445,
+            "claude-opus-5.5": 0.2618909674595814,
+            "gemini-4-neon": 0.469815319996098,
+            "gpt-6-luna": 0.5,
+            "gemini-3.8-flash-low": 0.8921239139432269
+          },
+          "gemini-3.8-flash-low": {
+            "gpt-6.1-sol": 0.02214493897599086,
+            "claude-opus-5.5": 0.04113917476348776,
+            "gemini-4-neon": 0.09678159570481917,
+            "gpt-6-luna": 0.10787608605677308,
+            "gemini-3.8-flash-low": 0.5
+          }
+        },
+        "ordered": [
+          "gpt-6.1-sol",
+          "claude-opus-5.5",
+          "gemini-4-neon",
+          "gpt-6-luna",
+          "gemini-3.8-flash-low"
+        ],
+        "agreement": [
+          {
+            "judges": [
+              "opus",
+              "sol"
+            ],
+            "same": 9,
+            "of": 10
+          },
+          {
+            "judges": [
+              "opus",
+              "gemini"
+            ],
+            "same": 5,
+            "of": 10
+          },
+          {
+            "judges": [
+              "sol",
+              "gemini"
+            ],
+            "same": 4,
+            "of": 10
+          }
+        ],
+        "selfPreference": [
+          {
+            "judge": "opus",
+            "model": "claude-opus-5.5",
+            "ownRank": 2,
+            "othersRank": 2.5
+          },
+          {
+            "judge": "sol",
+            "model": "gpt-6-luna",
+            "ownRank": 2,
+            "othersRank": 4
+          },
+          {
+            "judge": "sol",
+            "model": "gpt-6.1-sol",
+            "ownRank": 1,
+            "othersRank": 2
+          },
+          {
+            "judge": "gemini",
+            "model": "gemini-3.8-flash-low",
+            "ownRank": 4,
+            "othersRank": 5
+          },
+          {
+            "judge": "gemini",
+            "model": "gemini-4-neon",
+            "ownRank": 1,
+            "othersRank": 4
+          }
+        ]
+      }
+    }
+  },
+  "generationCostUsd": 1.6617640399999993
+}
